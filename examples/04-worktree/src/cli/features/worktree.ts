@@ -27,7 +27,7 @@ export function worktreeCommand(): Command {
       const worktree = await new WorktreeClient({ origin: DEFAULT_SERVER_URL }).markReady(
         worktreeID,
       );
-      process.stdout.write(`${JSON.stringify(worktree, undefined, 2)}\n`);
+      process.stdout.write(`${JSON.stringify(worktree)}\n`);
     });
 
   return command;
