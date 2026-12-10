@@ -121,6 +121,7 @@ minimumReleaseAgeExclude:
   - "@univerjs-pro/shape-editor"
   - "@univerjs-pro/shape-editor-ui"
   - "@univerjs-pro/sheets-chart"
+  - "@univerjs-pro/sheets-filter-view"
   - "@univerjs-pro/sheets-chart-ui"
   - "@univerjs-pro/sheets-outline"
   - "@univerjs-pro/sheets-outline-ui"
