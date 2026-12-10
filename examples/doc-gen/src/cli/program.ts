@@ -127,7 +127,7 @@ function operationArgumentFailure(message: string): OperationFailure {
 function writeResult(result: CliResult, json: boolean): void {
   if (json) {
     const stream = result.ok ? process.stdout : process.stderr;
-    stream.write(`${JSON.stringify(result, null, 2)}\n`);
+    stream.write(`${JSON.stringify(result)}\n`);
     return;
   }
   if (result.ok) {
