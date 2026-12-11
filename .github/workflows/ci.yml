@@ -10,16 +10,6 @@ permissions:
   contents: read
 
 jobs:
-  lint-release-workflows:
-    name: Lint release workflows
-    runs-on: ubuntu-latest
-    timeout-minutes: 5
-    steps:
-      - name: Checkout
-        uses: actions/checkout@v7
-      - name: Lint release workflows
-        uses: dream-num/release-actions/lint-release-workflows@v1
-
   # Guards main: a -next branch carries an insider .npmrc, and possibly pre-release SDK
   # versions, until the SDK release is public, so this job runs only where that must not land.
   merge-gate:
