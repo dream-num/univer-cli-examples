@@ -127,6 +127,7 @@ minimumReleaseAgeExclude:
   - "@univerjs-pro/sheets-outline-ui"
   - "@univerjs-pro/sheets-pivot"
   - "@univerjs-pro/sheets-pivot-chart"
+  - "@univerjs-pro/sheets-pivot-chart-ui"
   - "@univerjs-pro/sheets-pivot-ui"
   - "@univerjs-pro/sheets-print"
   - "@univerjs-pro/sheets-shape"
