@@ -52,14 +52,7 @@ it("edits and captures Sheet, Doc, and Slide units", async () => {
     "--json",
   );
   expect(JSON.parse(before)).toMatchObject({
-    ranges: [
-      {
-        displayValues: [
-          ["", ""],
-          ["", ""],
-        ],
-      },
-    ],
+    ranges: [{ cells: {} }],
   });
 
   const execution = JSON.parse(

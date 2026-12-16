@@ -54,14 +54,7 @@ it("edits and captures Sheet, Doc, and Slide drafts in Worktrees", async () => {
     "--json",
   );
   expect(JSON.parse(before)).toMatchObject({
-    ranges: [
-      {
-        displayValues: [
-          ["", ""],
-          ["", ""],
-        ],
-      },
-    ],
+    ranges: [{ cells: {} }],
   });
 
   const execution = JSON.parse(

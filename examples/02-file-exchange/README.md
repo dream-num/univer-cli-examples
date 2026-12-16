@@ -36,7 +36,7 @@ univer-example-cli inspect range A1:B2 --worksheet index:1 --unit "$IMPORTED_ID"
 univer-example-cli open --unit "$IMPORTED_ID"
 ```
 
-The import returns a new Unit ID. In the inspection output, the second row of `displayValues` should be `["January", "120"]`. The browser sidebar lists both the original `Sales` and the imported `Imported sales`. You can edit each Sheet independently.
+The import returns a new Unit ID. In the inspection output, `cells` should contain `"A2": "January"` and `"B2": 120`. The browser sidebar lists both the original `Sales` and the imported `Imported sales`. You can edit each Sheet independently.
 
 The same commands support Doc (`.docx`) and Slide (`.pptx`). The input file extension determines the Unit type on import. On export, use the extension that matches the Unit's type.
 
