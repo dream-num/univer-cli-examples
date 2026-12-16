@@ -1,0 +1,2 @@
+minimumReleaseAgeExclude:
+  - '@univerjs-pro/sheets-pivot-chart-ui@1.7.0-alpha.2'
