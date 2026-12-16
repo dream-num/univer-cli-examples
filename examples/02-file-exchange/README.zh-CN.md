@@ -36,7 +36,7 @@ univer-example-cli inspect range A1:B2 --worksheet index:1 --unit "$IMPORTED_ID"
 univer-example-cli open --unit "$IMPORTED_ID"
 ```
 
-导入会返回新的 Unit ID。检查输出的 `displayValues`，第二行应为 `["January", "120"]`。浏览器的文件列表中会同时出现原表 `Sales` 和导入的 `Imported sales`。两份表格独立保存，后续可以分别编辑。
+导入会返回新的 Unit ID。检查输出的 `cells`，应包含 `"A2": "January"` 和 `"B2": 120`。浏览器的文件列表中会同时出现原表 `Sales` 和导入的 `Imported sales`。两份表格独立保存，后续可以分别编辑。
 
 同样的命令也支持 Doc（`.docx`）和 Slide（`.pptx`）。导入时由文件扩展名决定 Unit 类型，导出时使用与 Unit 类型对应的扩展名。
 

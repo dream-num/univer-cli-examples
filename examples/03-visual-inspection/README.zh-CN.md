@@ -34,7 +34,7 @@ univer-example-cli inspect range A1:B2 --worksheet index:1 --unit "$SHEET_ID" --
 univer-example-cli screenshot --unit "$SHEET_ID" --sheet Data --range A1:B2 --out output/sheet
 ```
 
-检查输出的 `displayValues`，第二行应为 `["January", "120"]`。打开 `screenshot` 输出的 PNG 路径，确认表头和第二行的内容都可见，文字没有被裁切。需要在编辑器里调整时，运行 `univer-example-cli open --unit "$SHEET_ID"`。
+检查输出的 `cells`，应包含 `"A2": "January"` 和 `"B2": 120`。打开 `screenshot` 输出的 PNG 路径，确认表头和第二行的内容都可见，文字没有被裁切。需要在编辑器里调整时，运行 `univer-example-cli open --unit "$SHEET_ID"`。
 
 ## 检查 Doc 和 Slide
 

@@ -64,14 +64,7 @@ it("creates, inspects, executes, and opens Sheet, Doc, and Slide units", async (
     "--json",
   );
   expect(JSON.parse(before)).toMatchObject({
-    ranges: [
-      {
-        displayValues: [
-          ["", ""],
-          ["", ""],
-        ],
-      },
-    ],
+    ranges: [{ cells: {} }],
   });
 
   const execution = JSON.parse(

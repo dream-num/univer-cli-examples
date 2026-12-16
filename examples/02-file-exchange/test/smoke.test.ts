@@ -64,14 +64,7 @@ it("creates, inspects, executes, and opens Sheet, Doc, and Slide units", async (
     "--json",
   );
   expect(JSON.parse(before)).toMatchObject({
-    ranges: [
-      {
-        displayValues: [
-          ["", ""],
-          ["", ""],
-        ],
-      },
-    ],
+    ranges: [{ cells: {} }],
   });
 
   const execution = JSON.parse(
@@ -161,7 +154,7 @@ it("restores an imported workbook and its directory name after a restart", async
       await run("inspect", "range", "B2", "--worksheet", "index:1", "--unit", unitId, "--json"),
     ),
   ).toMatchObject({
-    ranges: [{ displayValues: [["120"]] }],
+    ranges: [{ cells: { B2: 120 } }],
   });
 }, 30_000);
 
