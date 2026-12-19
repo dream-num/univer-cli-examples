@@ -341,6 +341,9 @@ importers:
       fflate:
         specifier: 0.8.3
         version: 0.8.3
+      ooxml-inspector:
+        specifier: ^0.3.0
+        version: 0.3.0
       oxfmt:
         specifier: 0.64.0
         version: 0.64.0
@@ -461,6 +464,30 @@ packages:
   '@noble/hashes@2.2.0':
     resolution: {integrity: sha512-IYqDGiTXab6FniAgnSdZwgWbomxpy9FtYvLKs7wCUs2a8RkITG+DFGO1DM9cr+E3/RgADRpFjrKVaJ1z6sjtEg==}
     engines: {node: '>= 20.19.0'}
+
+  '@ooxml-inspector/drawingml@0.3.0':
+    resolution: {integrity: sha512-C3qQNo/Y6KKgZdKMkitEc9tPLGpdWUxrLdLuav9RSIkMeMpAb0X2CFW8wKFJkMOsMx/0sTB7mcFkAjcM1ftojg==}
+    engines: {node: '>=20'}
+
+  '@ooxml-inspector/formula@0.3.0':
+    resolution: {integrity: sha512-lDt/K3ZjmO+umZ1WK2aWKatC53EWccUK5ECU8tB8M6xT22KzZqSe7MGFLB2uf8CJr2xA6eDI8Z5qcKxS9j0HeQ==}
+    engines: {node: '>=20'}
+
+  '@ooxml-inspector/opc@0.3.0':
+    resolution: {integrity: sha512-IZCcal4wCQhDGKCqX8f+9/lXNL+yR2FJQgkNtoiK9LkaQvJ3PuXAH1MeIEkK2PlBthUCmj+OVVzp4yA0nLpkcQ==}
+    engines: {node: '>=20'}
+
+  '@ooxml-inspector/pptx@0.3.0':
+    resolution: {integrity: sha512-iBMpc4sGCucFKWqri91Byx7g3H/MqnLItzSK19o+GNe6ACHdvMw7+5Jb4WebV+9sbUmdopUkNFYS4quaRM0NxQ==}
+    engines: {node: '>=20'}
+
+  '@ooxml-inspector/xlsx@0.3.0':
+    resolution: {integrity: sha512-999JuV54fQ3x7GcJ0xLkHk+Zwo8pyl1Cw9EiDkeAyiR0sX+3/T381hUzK5a3KSVtpwQlbwPUPgUJeywldOyqvw==}
+    engines: {node: '>=20'}
+
+  '@ooxml-inspector/xml@0.3.0':
+    resolution: {integrity: sha512-7zLWx71pTnFelP8k6KiZS6oW7aL+1iKbnja0Ifez0RDJMwn5konWO4wwbqMvjeKmUbMnxbxjfU8AIHZTFSpe0g==}
+    engines: {node: '>=20'}
 
   '@oxc-project/runtime@0.139.0':
     resolution: {integrity: sha512-WnuGdceWtRdqD7f3alOIDXN6bnGuGtFjtQf/dHjzgn2im7eKaYRJTEl2T1kFEWPhBWCDk+UDYgsTLUE5L6jc0w==}
@@ -1402,93 +1429,93 @@ packages:
     resolution: {integrity: sha512-pSoU93bWNYHdIAkdKTIW0EfCQx8necMqoSn3TQgmSgoYvSDnfcX0i1zbQ7f7L2GHYt+es3TIw1ecOn2DeIUFfA==}
 
   '@univerjs-pro/bases-dashboard@1.6.3':
-    resolution: {integrity: sha512-TwM+EyHASxJ/k0krEiNuAb+A7LoZxd/d3AjqTCmnrURlfCD+FtKFyNiYvU+FRw0TZum2tvSa1JfiyUmlSW0FFA==, tarball: https://registry.npmjs.org/@univerjs-pro/bases-dashboard/-/bases-dashboard-1.6.3.tgz}
+    resolution: {integrity: sha512-TwM+EyHASxJ/k0krEiNuAb+A7LoZxd/d3AjqTCmnrURlfCD+FtKFyNiYvU+FRw0TZum2tvSa1JfiyUmlSW0FFA==}
 
   '@univerjs-pro/bases-thread-comment@1.6.3':
-    resolution: {integrity: sha512-iWuZ8DaoYeBpxqM+IJdY/XRcYMFaeAnjSy5uTpLQhEOPYgAL9IDev+9BKqgUUkehOykGh6X9GWKpCWWVyR4PPA==, tarball: https://registry.npmjs.org/@univerjs-pro/bases-thread-comment/-/bases-thread-comment-1.6.3.tgz}
+    resolution: {integrity: sha512-iWuZ8DaoYeBpxqM+IJdY/XRcYMFaeAnjSy5uTpLQhEOPYgAL9IDev+9BKqgUUkehOykGh6X9GWKpCWWVyR4PPA==}
 
   '@univerjs-pro/bases-ui@1.6.3':
-    resolution: {integrity: sha512-7BIXkCbQI60y1btQGVgmGAiHRScDKXnSmLGVbEloFNwgqTygJh3tSHxGmOwtPuIamSwHXH2dZAkj+hhyHmjLGg==, tarball: https://registry.npmjs.org/@univerjs-pro/bases-ui/-/bases-ui-1.6.3.tgz}
+    resolution: {integrity: sha512-7BIXkCbQI60y1btQGVgmGAiHRScDKXnSmLGVbEloFNwgqTygJh3tSHxGmOwtPuIamSwHXH2dZAkj+hhyHmjLGg==}
     peerDependencies:
       react: ^16.9.0 || ^17.0.0 || ^18.0.0 || ^19.0.0 || ^19.0.0-rc
       react-dom: ^16.9.0 || ^17.0.0 || ^18.0.0 || ^19.0.0 || ^19.0.0-rc
       rxjs: '>=7.0.0'
 
   '@univerjs-pro/bases@1.6.3':
-    resolution: {integrity: sha512-506d8/RQn6my3QWJd0egvZlg0/VnGXqarNXroXWMFqt8hFiq1Lc99t2NnimgUVBXcHUsmvtAWuHcAaCc12tu3g==, tarball: https://registry.npmjs.org/@univerjs-pro/bases/-/bases-1.6.3.tgz}
+    resolution: {integrity: sha512-506d8/RQn6my3QWJd0egvZlg0/VnGXqarNXroXWMFqt8hFiq1Lc99t2NnimgUVBXcHUsmvtAWuHcAaCc12tu3g==}
 
   '@univerjs-pro/boards-chart-ui@1.6.3':
-    resolution: {integrity: sha512-zr41y3zbR1UKbucGmUqWv8i3r2aYw5+A8jn4vXpPsuAr0wTviNmY/PhAdFb23nFFO70a8OY9whM3U3kDr5KPBQ==, tarball: https://registry.npmjs.org/@univerjs-pro/boards-chart-ui/-/boards-chart-ui-1.6.3.tgz}
+    resolution: {integrity: sha512-zr41y3zbR1UKbucGmUqWv8i3r2aYw5+A8jn4vXpPsuAr0wTviNmY/PhAdFb23nFFO70a8OY9whM3U3kDr5KPBQ==}
     peerDependencies:
       react: ^16.9.0 || ^17.0.0 || ^18.0.0 || ^19.0.0 || ^19.0.0-rc
       rxjs: '>=7.0.0'
 
   '@univerjs-pro/boards-chart@1.6.3':
-    resolution: {integrity: sha512-E63heXQupYGO6NK9wwE25rq9jNhsHVMF8YWs2wTsKZuvuXEzftaE9nvIALBQ0VvoyVl0SDJDPOXS+6p4rivsPw==, tarball: https://registry.npmjs.org/@univerjs-pro/boards-chart/-/boards-chart-1.6.3.tgz}
+    resolution: {integrity: sha512-E63heXQupYGO6NK9wwE25rq9jNhsHVMF8YWs2wTsKZuvuXEzftaE9nvIALBQ0VvoyVl0SDJDPOXS+6p4rivsPw==}
     peerDependencies:
       rxjs: '>=7.0.0'
 
   '@univerjs-pro/boards-latex-ui@1.6.3':
-    resolution: {integrity: sha512-HUQIfxGa2em3VFxvwTf5O5vWiyNyUMSjYvSRP5SSkzblYXkn+L7EPbU9iuj5Ch9b6rzn3VScS63e9QO0oRLwhA==, tarball: https://registry.npmjs.org/@univerjs-pro/boards-latex-ui/-/boards-latex-ui-1.6.3.tgz}
+    resolution: {integrity: sha512-HUQIfxGa2em3VFxvwTf5O5vWiyNyUMSjYvSRP5SSkzblYXkn+L7EPbU9iuj5Ch9b6rzn3VScS63e9QO0oRLwhA==}
 
   '@univerjs-pro/boards-mind-ui@1.6.3':
-    resolution: {integrity: sha512-2mzmW6Qwe7kAbPxi4jSEzj2/Ii/aIx3dqXqJ/GCb2QiDzfFBJMQZeLhPpeQFW95fkFF/H8/K20yDDZl3KuJtaw==, tarball: https://registry.npmjs.org/@univerjs-pro/boards-mind-ui/-/boards-mind-ui-1.6.3.tgz}
+    resolution: {integrity: sha512-2mzmW6Qwe7kAbPxi4jSEzj2/Ii/aIx3dqXqJ/GCb2QiDzfFBJMQZeLhPpeQFW95fkFF/H8/K20yDDZl3KuJtaw==}
     peerDependencies:
       react: ^16.9.0 || ^17.0.0 || ^18.0.0 || ^19.0.0 || ^19.0.0-rc
       rxjs: '>=7.0.0'
 
   '@univerjs-pro/boards-mind@1.6.3':
-    resolution: {integrity: sha512-v8qG2zrNPEtzfR2m9aQPKzRzZDxSYN0kOoOeqiIBCGUEsjbgjNmg2e+Z6zVHAchr4CAYHDwiat55LWcwrYDOSQ==, tarball: https://registry.npmjs.org/@univerjs-pro/boards-mind/-/boards-mind-1.6.3.tgz}
+    resolution: {integrity: sha512-v8qG2zrNPEtzfR2m9aQPKzRzZDxSYN0kOoOeqiIBCGUEsjbgjNmg2e+Z6zVHAchr4CAYHDwiat55LWcwrYDOSQ==}
 
   '@univerjs-pro/boards-print@1.6.3':
-    resolution: {integrity: sha512-tQgPwUXwrFdQCo2nTNTI/7R/JqaXuVDDL8BbTWSqjN83zj8iBWe2aLOX95lvBGYSdZCiYYxnCz4o673Q2SmaIA==, tarball: https://registry.npmjs.org/@univerjs-pro/boards-print/-/boards-print-1.6.3.tgz}
+    resolution: {integrity: sha512-tQgPwUXwrFdQCo2nTNTI/7R/JqaXuVDDL8BbTWSqjN83zj8iBWe2aLOX95lvBGYSdZCiYYxnCz4o673Q2SmaIA==}
     peerDependencies:
       react: ^16.9.0 || ^17.0.0 || ^18.0.0 || ^19.0.0 || ^19.0.0-rc
       rxjs: '>=7.0.0'
 
   '@univerjs-pro/boards-table-ui@1.6.3':
-    resolution: {integrity: sha512-fz8sIiVug9KiVbT2MnjaoBeNKACIYTZs9XNb0Mb+9LyBpS3sa55yvr/4jp+DDgmaqOeXgaQwz7ev4W3GRI57ZA==, tarball: https://registry.npmjs.org/@univerjs-pro/boards-table-ui/-/boards-table-ui-1.6.3.tgz}
+    resolution: {integrity: sha512-fz8sIiVug9KiVbT2MnjaoBeNKACIYTZs9XNb0Mb+9LyBpS3sa55yvr/4jp+DDgmaqOeXgaQwz7ev4W3GRI57ZA==}
     peerDependencies:
       react: ^16.9.0 || ^17.0.0 || ^18.0.0 || ^19.0.0 || ^19.0.0-rc
 
   '@univerjs-pro/boards-table@1.6.3':
-    resolution: {integrity: sha512-4uDBwCXaWE6AFQHFj+fXOcWH+reU3yxuKj7Vju885TINeCOVp8dIE2to9MHbAN4PjgzlsPWEwC28QjFuhIrpCg==, tarball: https://registry.npmjs.org/@univerjs-pro/boards-table/-/boards-table-1.6.3.tgz}
+    resolution: {integrity: sha512-4uDBwCXaWE6AFQHFj+fXOcWH+reU3yxuKj7Vju885TINeCOVp8dIE2to9MHbAN4PjgzlsPWEwC28QjFuhIrpCg==}
 
   '@univerjs-pro/boards-thread-comment@1.6.3':
-    resolution: {integrity: sha512-q6ZK7VwOmL0e1YpzyrinBOqBdMPe5vDaMUUnJgE1aHsT4qtrZ/71q0mR0pjv/3PkH4UAceFte9NtB+LM50OytA==, tarball: https://registry.npmjs.org/@univerjs-pro/boards-thread-comment/-/boards-thread-comment-1.6.3.tgz}
+    resolution: {integrity: sha512-q6ZK7VwOmL0e1YpzyrinBOqBdMPe5vDaMUUnJgE1aHsT4qtrZ/71q0mR0pjv/3PkH4UAceFte9NtB+LM50OytA==}
 
   '@univerjs-pro/boards-ui@1.6.3':
-    resolution: {integrity: sha512-392TF5RZW52DkiwZ0eDqq/lge1QfSRJ0HyDmSe/n5hF2TqYe0EYK+g2oQsAqjVYF2ekutbrVNNkDc3kmqZEYXQ==, tarball: https://registry.npmjs.org/@univerjs-pro/boards-ui/-/boards-ui-1.6.3.tgz}
+    resolution: {integrity: sha512-392TF5RZW52DkiwZ0eDqq/lge1QfSRJ0HyDmSe/n5hF2TqYe0EYK+g2oQsAqjVYF2ekutbrVNNkDc3kmqZEYXQ==}
     peerDependencies:
       react: ^16.9.0 || ^17.0.0 || ^18.0.0 || ^19.0.0 || ^19.0.0-rc
       react-dom: ^16.9.0 || ^17.0.0 || ^18.0.0 || ^19.0.0 || ^19.0.0-rc
       rxjs: '>=7.0.0'
 
   '@univerjs-pro/boards@1.6.3':
-    resolution: {integrity: sha512-t7DcSzd45tHeAzg22R/R5mWyxB/RlXqIRyFvBg5k+Qg5CMDibP18K/ddQOV+KDyLS7WH2/yjTIjDROJEMyO2fA==, tarball: https://registry.npmjs.org/@univerjs-pro/boards/-/boards-1.6.3.tgz}
+    resolution: {integrity: sha512-t7DcSzd45tHeAzg22R/R5mWyxB/RlXqIRyFvBg5k+Qg5CMDibP18K/ddQOV+KDyLS7WH2/yjTIjDROJEMyO2fA==}
     peerDependencies:
       rxjs: '>=7.0.0'
 
   '@univerjs-pro/chart-embed@1.6.3':
-    resolution: {integrity: sha512-fTwBf1K/hg5agelgFtixHXQchYWymuVJMMSuXu7jmZ9Icqbd8yekMqGpMPSYptEv5gu/JsL3duDvldA6kgVtHg==, tarball: https://registry.npmjs.org/@univerjs-pro/chart-embed/-/chart-embed-1.6.3.tgz}
+    resolution: {integrity: sha512-fTwBf1K/hg5agelgFtixHXQchYWymuVJMMSuXu7jmZ9Icqbd8yekMqGpMPSYptEv5gu/JsL3duDvldA6kgVtHg==}
 
   '@univerjs-pro/chart-ui@1.6.3':
-    resolution: {integrity: sha512-OoRo/H9F4x7I4XQfmSGsPqKJG5bwybSP/xqZkRXrLEhCsumB688mVl0XKXj3/eyNYqKtgt8/bbJQgwgvKA3JIQ==, tarball: https://registry.npmjs.org/@univerjs-pro/chart-ui/-/chart-ui-1.6.3.tgz}
+    resolution: {integrity: sha512-OoRo/H9F4x7I4XQfmSGsPqKJG5bwybSP/xqZkRXrLEhCsumB688mVl0XKXj3/eyNYqKtgt8/bbJQgwgvKA3JIQ==}
     peerDependencies:
       react: ^16.9.0 || ^17.0.0 || ^18.0.0 || ^19.0.0 || ^19.0.0-rc
       rxjs: '>=7.0.0'
 
   '@univerjs-pro/cli-assets@0.1.0':
-    resolution: {integrity: sha512-LWgwulcNkL4lnaosAyPwTssgtih52FCgGfMt7k6QRWz1scRakjNp++3souMaIxbzxXjIPXSJmwwXiNCsWnBMCA==, tarball: https://registry.npmjs.org/@univerjs-pro/cli-assets/-/cli-assets-0.1.0.tgz}
+    resolution: {integrity: sha512-LWgwulcNkL4lnaosAyPwTssgtih52FCgGfMt7k6QRWz1scRakjNp++3souMaIxbzxXjIPXSJmwwXiNCsWnBMCA==}
 
   '@univerjs-pro/collaboration-client-ui@1.6.3':
-    resolution: {integrity: sha512-atCSMvJIWJe9Jiud7y9xUQvAuJo8dBD2Dy1KKXAkHYB4BXHttKNRfVVhh867G6MaiPV5ENLNvw7DF5anfOmipA==, tarball: https://registry.npmjs.org/@univerjs-pro/collaboration-client-ui/-/collaboration-client-ui-1.6.3.tgz}
+    resolution: {integrity: sha512-atCSMvJIWJe9Jiud7y9xUQvAuJo8dBD2Dy1KKXAkHYB4BXHttKNRfVVhh867G6MaiPV5ENLNvw7DF5anfOmipA==}
     peerDependencies:
       react: ^16.9.0 || ^17.0.0 || ^18.0.0 || ^19.0.0 || ^19.0.0-rc
       rxjs: '>=7.0.0'
 
   '@univerjs-pro/collaboration-client@1.6.3':
-    resolution: {integrity: sha512-aRfLub9Go+13m2MyaHQ22SHRzPaNhAyUo1/4GdqVC1LwxLC/bhj0vxhiB1td2fifdUH7Eg2vjUXqgxxP8EVwtg==, tarball: https://registry.npmjs.org/@univerjs-pro/collaboration-client/-/collaboration-client-1.6.3.tgz}
+    resolution: {integrity: sha512-aRfLub9Go+13m2MyaHQ22SHRzPaNhAyUo1/4GdqVC1LwxLC/bhj0vxhiB1td2fifdUH7Eg2vjUXqgxxP8EVwtg==}
     peerDependencies:
       rxjs: '>=7.0.0'
 
@@ -1522,172 +1549,172 @@ packages:
     resolution: {integrity: sha512-fa8KezhddTYUP8LCUJVXNvv6C0ujkdzha1XPEl3q/44Vng0SaBwiji0McVFPeTpkiHQ1eGy0xVDWO+qohqwBvg==}
 
   '@univerjs-pro/collaboration@1.6.3':
-    resolution: {integrity: sha512-aKB2yQyb5Ypyp8dL2GVSkhjbHGKuX9Xp649+WrGqs95BAx9r1yuFEY8zxYMS+gfb9att184DMxhGKxWRwaLe9w==, tarball: https://registry.npmjs.org/@univerjs-pro/collaboration/-/collaboration-1.6.3.tgz}
+    resolution: {integrity: sha512-aKB2yQyb5Ypyp8dL2GVSkhjbHGKuX9Xp649+WrGqs95BAx9r1yuFEY8zxYMS+gfb9att184DMxhGKxWRwaLe9w==}
     peerDependencies:
       rxjs: '>=7.0.0'
 
   '@univerjs-pro/docs-callout-ui@1.6.3':
-    resolution: {integrity: sha512-prhLrZ8DRoyZT/RFdqWou9E2Fr0YNpkt//7rEOGzDj86UvBdBVO0BDyPS9I7t9xm0HKvduLqAw/ORbhmH74F4w==, tarball: https://registry.npmjs.org/@univerjs-pro/docs-callout-ui/-/docs-callout-ui-1.6.3.tgz}
+    resolution: {integrity: sha512-prhLrZ8DRoyZT/RFdqWou9E2Fr0YNpkt//7rEOGzDj86UvBdBVO0BDyPS9I7t9xm0HKvduLqAw/ORbhmH74F4w==}
     peerDependencies:
       react: ^16.9.0 || ^17.0.0 || ^18.0.0 || ^19.0.0 || ^19.0.0-rc
       rxjs: '>=7.0.0'
 
   '@univerjs-pro/docs-callout@1.6.3':
-    resolution: {integrity: sha512-G9QjGrTFVnqa/XDIWjG9Evg0vqZ6mLrlI4t2XecmlmNQfFEGZH08Gfus0SbCx3eRFnbM+YLP6KLuE3j7YWOqWg==, tarball: https://registry.npmjs.org/@univerjs-pro/docs-callout/-/docs-callout-1.6.3.tgz}
+    resolution: {integrity: sha512-G9QjGrTFVnqa/XDIWjG9Evg0vqZ6mLrlI4t2XecmlmNQfFEGZH08Gfus0SbCx3eRFnbM+YLP6KLuE3j7YWOqWg==}
     peerDependencies:
       rxjs: '>=7.0.0'
 
   '@univerjs-pro/docs-chart-ui@1.6.3':
-    resolution: {integrity: sha512-FmmjhkYbkL8JqgaD66aa0KZkAZI4w872+dwi5u4j/0jM88Bf6qniUuwNs1bXOq230ejoUXocFKVuYubm2KsmDA==, tarball: https://registry.npmjs.org/@univerjs-pro/docs-chart-ui/-/docs-chart-ui-1.6.3.tgz}
+    resolution: {integrity: sha512-FmmjhkYbkL8JqgaD66aa0KZkAZI4w872+dwi5u4j/0jM88Bf6qniUuwNs1bXOq230ejoUXocFKVuYubm2KsmDA==}
     peerDependencies:
       react: ^16.9.0 || ^17.0.0 || ^18.0.0 || ^19.0.0 || ^19.0.0-rc
       rxjs: '>=7.0.0'
 
   '@univerjs-pro/docs-chart@1.6.3':
-    resolution: {integrity: sha512-NZvKaFtxJxbHG9GPl0Q17qkYYkDsv2dTzFK8BLQS6N+ngkl9M9j0gIJgYlcQdUob8y+3zrFt7ukAL9+V+lU4Cw==, tarball: https://registry.npmjs.org/@univerjs-pro/docs-chart/-/docs-chart-1.6.3.tgz}
+    resolution: {integrity: sha512-NZvKaFtxJxbHG9GPl0Q17qkYYkDsv2dTzFK8BLQS6N+ngkl9M9j0gIJgYlcQdUob8y+3zrFt7ukAL9+V+lU4Cw==}
     peerDependencies:
       rxjs: '>=7.0.0'
 
   '@univerjs-pro/docs-code-ui@1.6.3':
-    resolution: {integrity: sha512-HqHvgLeMjDH7MhsgDSViRbwAbRJYTDi54k/UBSn2U0w8dSM662564scO9HnrZmtrXPnE277zg7UwMOSOwg3zkA==, tarball: https://registry.npmjs.org/@univerjs-pro/docs-code-ui/-/docs-code-ui-1.6.3.tgz}
+    resolution: {integrity: sha512-HqHvgLeMjDH7MhsgDSViRbwAbRJYTDi54k/UBSn2U0w8dSM662564scO9HnrZmtrXPnE277zg7UwMOSOwg3zkA==}
     peerDependencies:
       react: ^16.9.0 || ^17.0.0 || ^18.0.0 || ^19.0.0 || ^19.0.0-rc
       rxjs: '>=7.0.0'
 
   '@univerjs-pro/docs-code@1.6.3':
-    resolution: {integrity: sha512-nT4IK+vv1wOiITTGy67kDnXGlI7ns3jAXqxX9yVwCv5CQpqc+8PuBJuWGu5MEbP8ziuSvA9mTKRV3jNaQwb1lw==, tarball: https://registry.npmjs.org/@univerjs-pro/docs-code/-/docs-code-1.6.3.tgz}
+    resolution: {integrity: sha512-nT4IK+vv1wOiITTGy67kDnXGlI7ns3jAXqxX9yVwCv5CQpqc+8PuBJuWGu5MEbP8ziuSvA9mTKRV3jNaQwb1lw==}
     peerDependencies:
       rxjs: '>=7.0.0'
 
   '@univerjs-pro/docs-column-ui@1.6.3':
-    resolution: {integrity: sha512-56UVWL7tLrU8/aLUaQkkYSnfkyUxC1Dwo1dR4oyYHngG+pEHnRjSNm/bUn/KNoAAg18XDdEdnTh8n9u2AyrOVg==, tarball: https://registry.npmjs.org/@univerjs-pro/docs-column-ui/-/docs-column-ui-1.6.3.tgz}
+    resolution: {integrity: sha512-56UVWL7tLrU8/aLUaQkkYSnfkyUxC1Dwo1dR4oyYHngG+pEHnRjSNm/bUn/KNoAAg18XDdEdnTh8n9u2AyrOVg==}
     peerDependencies:
       react: ^16.9.0 || ^17.0.0 || ^18.0.0 || ^19.0.0 || ^19.0.0-rc
       rxjs: '>=7.0.0'
 
   '@univerjs-pro/docs-column@1.6.3':
-    resolution: {integrity: sha512-QZ+agB166XcuKG9Sf4o21zcv2E6dGbVSZKigGOX+jguJNdglH/fdgRFRdkPVUoNKWTatjuEeXGG9Nc5k0oRh9w==, tarball: https://registry.npmjs.org/@univerjs-pro/docs-column/-/docs-column-1.6.3.tgz}
+    resolution: {integrity: sha512-QZ+agB166XcuKG9Sf4o21zcv2E6dGbVSZKigGOX+jguJNdglH/fdgRFRdkPVUoNKWTatjuEeXGG9Nc5k0oRh9w==}
 
   '@univerjs-pro/docs-latex-ui@1.6.3':
-    resolution: {integrity: sha512-5UfnUqtGWt0NKlu/CybrpRcbKFo85+ztJKS2ZHpSKggfDJt30M9SG66f78J1GtWiEXZ/ThIjpG8SloY+jp4YdA==, tarball: https://registry.npmjs.org/@univerjs-pro/docs-latex-ui/-/docs-latex-ui-1.6.3.tgz}
+    resolution: {integrity: sha512-5UfnUqtGWt0NKlu/CybrpRcbKFo85+ztJKS2ZHpSKggfDJt30M9SG66f78J1GtWiEXZ/ThIjpG8SloY+jp4YdA==}
     peerDependencies:
       react: ^16.9.0 || ^17.0.0 || ^18.0.0 || ^19.0.0 || ^19.0.0-rc
       rxjs: '>=7.0.0'
 
   '@univerjs-pro/docs-latex@1.6.3':
-    resolution: {integrity: sha512-snMnuP38wUKpTcUBMKkYM/6mbwaF35iKlZz2A6Yy/0UjfUP7TIJP3+g+sP+A9uwd9OzG/6v/EuJkSU3YWFxcuQ==, tarball: https://registry.npmjs.org/@univerjs-pro/docs-latex/-/docs-latex-1.6.3.tgz}
+    resolution: {integrity: sha512-snMnuP38wUKpTcUBMKkYM/6mbwaF35iKlZz2A6Yy/0UjfUP7TIJP3+g+sP+A9uwd9OzG/6v/EuJkSU3YWFxcuQ==}
     peerDependencies:
       rxjs: '>=7.0.0'
 
   '@univerjs-pro/docs-list-ui@1.6.3':
-    resolution: {integrity: sha512-jyw8f56dEgmuw9X3HrLBa3rglF/owZxqiAmNFrg65jdqgqdBcGIbB0txYjax4T6/M4IF2/1hemiAgBuXNu/eww==, tarball: https://registry.npmjs.org/@univerjs-pro/docs-list-ui/-/docs-list-ui-1.6.3.tgz}
+    resolution: {integrity: sha512-jyw8f56dEgmuw9X3HrLBa3rglF/owZxqiAmNFrg65jdqgqdBcGIbB0txYjax4T6/M4IF2/1hemiAgBuXNu/eww==}
     peerDependencies:
       react: ^16.9.0 || ^17.0.0 || ^18.0.0 || ^19.0.0 || ^19.0.0-rc
       rxjs: '>=7.0.0'
 
   '@univerjs-pro/docs-list@1.6.3':
-    resolution: {integrity: sha512-kEVhkKVd9cejzatzijuO9XAYDaMEHpR6Jol4YyXFeQvmS7rMfhoGz+WaA4ooGuQ4UhuCHpf/ICKo4MXpwLI/jA==, tarball: https://registry.npmjs.org/@univerjs-pro/docs-list/-/docs-list-1.6.3.tgz}
+    resolution: {integrity: sha512-kEVhkKVd9cejzatzijuO9XAYDaMEHpR6Jol4YyXFeQvmS7rMfhoGz+WaA4ooGuQ4UhuCHpf/ICKo4MXpwLI/jA==}
 
   '@univerjs-pro/docs-print@1.6.3':
-    resolution: {integrity: sha512-S9JBo1N94zNAn3LNMG4peQk1jYcnS1IPEYB9tqeYz/CWhhndg3HK9N3ipQpNuJiA6pOPaLVrLxFogbnEnn0I/Q==, tarball: https://registry.npmjs.org/@univerjs-pro/docs-print/-/docs-print-1.6.3.tgz}
+    resolution: {integrity: sha512-S9JBo1N94zNAn3LNMG4peQk1jYcnS1IPEYB9tqeYz/CWhhndg3HK9N3ipQpNuJiA6pOPaLVrLxFogbnEnn0I/Q==}
     peerDependencies:
       react: ^16.9.0 || ^17.0.0 || ^18.0.0 || ^19.0.0 || ^19.0.0-rc
       rxjs: '>=7.0.0'
 
   '@univerjs-pro/docs-quote-ui@1.6.3':
-    resolution: {integrity: sha512-nl3mmrd0DH+dw0M3+3KtpC6emkqU5NqI2aiZ1VZUqvghp0XPGvmb1GHniw4BP7CDpHossoQXbVIwhfCBKRry6g==, tarball: https://registry.npmjs.org/@univerjs-pro/docs-quote-ui/-/docs-quote-ui-1.6.3.tgz}
+    resolution: {integrity: sha512-nl3mmrd0DH+dw0M3+3KtpC6emkqU5NqI2aiZ1VZUqvghp0XPGvmb1GHniw4BP7CDpHossoQXbVIwhfCBKRry6g==}
     peerDependencies:
       react: ^16.9.0 || ^17.0.0 || ^18.0.0 || ^19.0.0 || ^19.0.0-rc
       rxjs: '>=7.0.0'
 
   '@univerjs-pro/docs-quote@1.6.3':
-    resolution: {integrity: sha512-UjGWPNXGLyzoYzCqOFQjxaFlzNx2d3q38epSHMCC2z+AiOQXdGoI8IVGScUywOyouyZ60PuPQwE3EXSpB2MSVw==, tarball: https://registry.npmjs.org/@univerjs-pro/docs-quote/-/docs-quote-1.6.3.tgz}
+    resolution: {integrity: sha512-UjGWPNXGLyzoYzCqOFQjxaFlzNx2d3q38epSHMCC2z+AiOQXdGoI8IVGScUywOyouyZ60PuPQwE3EXSpB2MSVw==}
 
   '@univerjs-pro/docs-shape-ui@1.6.3':
-    resolution: {integrity: sha512-4KfvKLaQmugavKTjJ9vuNDJgL0N4xsOzUMPtWiqfPpBUAUfYDSqvlwqVDMJyNrf3+JROUlPQkOWP4Tt78BQijA==, tarball: https://registry.npmjs.org/@univerjs-pro/docs-shape-ui/-/docs-shape-ui-1.6.3.tgz}
+    resolution: {integrity: sha512-4KfvKLaQmugavKTjJ9vuNDJgL0N4xsOzUMPtWiqfPpBUAUfYDSqvlwqVDMJyNrf3+JROUlPQkOWP4Tt78BQijA==}
     peerDependencies:
       react: ^16.9.0 || ^17.0.0 || ^18.0.0 || ^19.0.0 || ^19.0.0-rc
       rxjs: '>=7.0.0'
 
   '@univerjs-pro/docs-shape@1.6.3':
-    resolution: {integrity: sha512-5WFaVDjy3bQV1bextx6LGGNmBniGLNCL5ggZ0sHN42FI62nD0kAt/fdJo4YtWLgG7xQ32C43ULIEUF20UyMDhg==, tarball: https://registry.npmjs.org/@univerjs-pro/docs-shape/-/docs-shape-1.6.3.tgz}
+    resolution: {integrity: sha512-5WFaVDjy3bQV1bextx6LGGNmBniGLNCL5ggZ0sHN42FI62nD0kAt/fdJo4YtWLgG7xQ32C43ULIEUF20UyMDhg==}
 
   '@univerjs-pro/docs-table-ui@1.6.3':
-    resolution: {integrity: sha512-t4cI1jjXXUr0BbGQKkEo9t7tCasC5FBDO2d5rJC+WFF3jwXKgbFV9UqcrPMcL6Z/jIxWAZJphLYp5Ymf/9MNhw==, tarball: https://registry.npmjs.org/@univerjs-pro/docs-table-ui/-/docs-table-ui-1.6.3.tgz}
+    resolution: {integrity: sha512-t4cI1jjXXUr0BbGQKkEo9t7tCasC5FBDO2d5rJC+WFF3jwXKgbFV9UqcrPMcL6Z/jIxWAZJphLYp5Ymf/9MNhw==}
     peerDependencies:
       react: ^16.9.0 || ^17.0.0 || ^18.0.0 || ^19.0.0 || ^19.0.0-rc
       react-dom: ^16.9.0 || ^17.0.0 || ^18.0.0 || ^19.0.0 || ^19.0.0-rc
       rxjs: '>=7.0.0'
 
   '@univerjs-pro/docs-table@1.6.3':
-    resolution: {integrity: sha512-NlW7nlV1Ft9+/dPGUM6gIaFRBgUoTp6JextrqAr+axeKz0jnPSMjh+2zlOk9O+rb2IjO9qUlc3PQiRaOF7qpog==, tarball: https://registry.npmjs.org/@univerjs-pro/docs-table/-/docs-table-1.6.3.tgz}
+    resolution: {integrity: sha512-NlW7nlV1Ft9+/dPGUM6gIaFRBgUoTp6JextrqAr+axeKz0jnPSMjh+2zlOk9O+rb2IjO9qUlc3PQiRaOF7qpog==}
     peerDependencies:
       rxjs: '>=7.0.0'
 
   '@univerjs-pro/embed-ui@1.6.3':
-    resolution: {integrity: sha512-dX1XrxK7hs5iyGX9yUYRIqpnzIC1uq8Bn/YPp4jLtEJKs0scD65OFhK2zq1KEoh4IzX4XTikxtPJ7DRYNrggUA==, tarball: https://registry.npmjs.org/@univerjs-pro/embed-ui/-/embed-ui-1.6.3.tgz}
+    resolution: {integrity: sha512-dX1XrxK7hs5iyGX9yUYRIqpnzIC1uq8Bn/YPp4jLtEJKs0scD65OFhK2zq1KEoh4IzX4XTikxtPJ7DRYNrggUA==}
     peerDependencies:
       react: ^16.9.0 || ^17.0.0 || ^18.0.0 || ^19.0.0 || ^19.0.0-rc
       react-dom: ^16.9.0 || ^17.0.0 || ^18.0.0 || ^19.0.0 || ^19.0.0-rc
       rxjs: '>=7.0.0'
 
   '@univerjs-pro/embed-unit-ui@1.6.3':
-    resolution: {integrity: sha512-WA+AoIAKduTxGA/Z+7Us/5f+5s9J7hF7fX905Rij+Qg7pBEC+22n71xtJ589MvaTdqwf1nxrblZuRvgYSu6lDg==, tarball: https://registry.npmjs.org/@univerjs-pro/embed-unit-ui/-/embed-unit-ui-1.6.3.tgz}
+    resolution: {integrity: sha512-WA+AoIAKduTxGA/Z+7Us/5f+5s9J7hF7fX905Rij+Qg7pBEC+22n71xtJ589MvaTdqwf1nxrblZuRvgYSu6lDg==}
     peerDependencies:
       react: ^16.9.0 || ^17.0.0 || ^18.0.0 || ^19.0.0 || ^19.0.0-rc
       rxjs: '>=7.0.0'
 
   '@univerjs-pro/embed@1.6.3':
-    resolution: {integrity: sha512-jTG2nXefHLV7Qw2Qzdc7xN7Xj/0U8QaeGgSYOwrHDsBjOaWVqKpl+/Pvg9Ia6mCQbkVYs4O5yADVxV4Ri5xt6A==, tarball: https://registry.npmjs.org/@univerjs-pro/embed/-/embed-1.6.3.tgz}
+    resolution: {integrity: sha512-jTG2nXefHLV7Qw2Qzdc7xN7Xj/0U8QaeGgSYOwrHDsBjOaWVqKpl+/Pvg9Ia6mCQbkVYs4O5yADVxV4Ri5xt6A==}
     peerDependencies:
       rxjs: '>=7.0.0'
 
   '@univerjs-pro/engine-chart@1.6.3':
-    resolution: {integrity: sha512-pfzZX9Asgk03oomzFe8HdMDb9bsxceeFQPSAemTIMBaCK8fu9vREJOXC9nLKaba83UL7NPrLhhgtHeF0XXWdhg==, tarball: https://registry.npmjs.org/@univerjs-pro/engine-chart/-/engine-chart-1.6.3.tgz}
+    resolution: {integrity: sha512-pfzZX9Asgk03oomzFe8HdMDb9bsxceeFQPSAemTIMBaCK8fu9vREJOXC9nLKaba83UL7NPrLhhgtHeF0XXWdhg==}
     peerDependencies:
       rxjs: '>=7.0.0'
 
   '@univerjs-pro/engine-formula-rust-binding-darwin-arm64@1.3.1':
-    resolution: {integrity: sha512-VJIb6TOKW6A1QUjSbA3khB4+k3hw6/nt2RMfrgnwvBBiIKz6rm6DcLOaP0yD47/GFJB3nyLiKqO92Yp6X9B5wg==, tarball: https://registry.npmjs.org/@univerjs-pro/engine-formula-rust-binding-darwin-arm64/-/engine-formula-rust-binding-darwin-arm64-1.3.1.tgz}
+    resolution: {integrity: sha512-VJIb6TOKW6A1QUjSbA3khB4+k3hw6/nt2RMfrgnwvBBiIKz6rm6DcLOaP0yD47/GFJB3nyLiKqO92Yp6X9B5wg==}
     cpu: [arm64]
     os: [darwin]
 
   '@univerjs-pro/engine-formula-rust-binding-darwin-x64@1.3.1':
-    resolution: {integrity: sha512-wYGa0cHfCMVE0ikjObkHcQd1BEIsluG240H2ef/WNhC2kH7oBPL9cYW/Ch4sMeXBaZ5dioT6+tE83g6qehrw4w==, tarball: https://registry.npmjs.org/@univerjs-pro/engine-formula-rust-binding-darwin-x64/-/engine-formula-rust-binding-darwin-x64-1.3.1.tgz}
+    resolution: {integrity: sha512-wYGa0cHfCMVE0ikjObkHcQd1BEIsluG240H2ef/WNhC2kH7oBPL9cYW/Ch4sMeXBaZ5dioT6+tE83g6qehrw4w==}
     cpu: [x64]
     os: [darwin]
 
   '@univerjs-pro/engine-formula-rust-binding-linux-arm64-gnu@1.3.1':
-    resolution: {integrity: sha512-mGp0oamHve0iALUqpaTHJZkNl6I7g1Vj1s8TGtv+K/Gbk8NGy3Wa9Hn4LCcho31OA5Y7hC1R8rLEeCWQlIJoiw==, tarball: https://registry.npmjs.org/@univerjs-pro/engine-formula-rust-binding-linux-arm64-gnu/-/engine-formula-rust-binding-linux-arm64-gnu-1.3.1.tgz}
+    resolution: {integrity: sha512-mGp0oamHve0iALUqpaTHJZkNl6I7g1Vj1s8TGtv+K/Gbk8NGy3Wa9Hn4LCcho31OA5Y7hC1R8rLEeCWQlIJoiw==}
     cpu: [arm64]
     os: [linux]
     libc: [glibc]
 
   '@univerjs-pro/engine-formula-rust-binding-linux-arm64-musl@1.3.1':
-    resolution: {integrity: sha512-QYoNOp+Jw/hSiKUxHOpYu1bearTHbUYbijtVfnTrvScVbe/ci9uxpnnU6MksPPMZUhfFgGIMts37nbLeSdZmPw==, tarball: https://registry.npmjs.org/@univerjs-pro/engine-formula-rust-binding-linux-arm64-musl/-/engine-formula-rust-binding-linux-arm64-musl-1.3.1.tgz}
+    resolution: {integrity: sha512-QYoNOp+Jw/hSiKUxHOpYu1bearTHbUYbijtVfnTrvScVbe/ci9uxpnnU6MksPPMZUhfFgGIMts37nbLeSdZmPw==}
     cpu: [arm64]
     os: [linux]
     libc: [musl]
 
   '@univerjs-pro/engine-formula-rust-binding-linux-x64-gnu@1.3.1':
-    resolution: {integrity: sha512-5zPvf6ZmJu/0vxjA7Ke2lQsn9aMkZemlpprw1aTxvTblc4nK0CWsptzw7VGPDJZK322a1pChSg0eD12R99cnlg==, tarball: https://registry.npmjs.org/@univerjs-pro/engine-formula-rust-binding-linux-x64-gnu/-/engine-formula-rust-binding-linux-x64-gnu-1.3.1.tgz}
+    resolution: {integrity: sha512-5zPvf6ZmJu/0vxjA7Ke2lQsn9aMkZemlpprw1aTxvTblc4nK0CWsptzw7VGPDJZK322a1pChSg0eD12R99cnlg==}
     cpu: [x64]
     os: [linux]
     libc: [glibc]
 
   '@univerjs-pro/engine-formula-rust-binding-linux-x64-musl@1.3.1':
-    resolution: {integrity: sha512-ZUuhUa1ryEz/lD1c/yZi76ELdsC17hO470hFZSESRRi0Qn/kIqrbxNY+U3LHTV2zGFViQ9x2c2iznak4PBfuHQ==, tarball: https://registry.npmjs.org/@univerjs-pro/engine-formula-rust-binding-linux-x64-musl/-/engine-formula-rust-binding-linux-x64-musl-1.3.1.tgz}
+    resolution: {integrity: sha512-ZUuhUa1ryEz/lD1c/yZi76ELdsC17hO470hFZSESRRi0Qn/kIqrbxNY+U3LHTV2zGFViQ9x2c2iznak4PBfuHQ==}
     cpu: [x64]
     os: [linux]
     libc: [musl]
 
   '@univerjs-pro/engine-formula-rust-binding-win32-x64-msvc@1.3.1':
-    resolution: {integrity: sha512-yLpF4tOOYfcNTPliaO7RILfVqb708FZ92/l1wHUZF8KaAQ8cO1XYgsitt5gzp7X17cSi18lrXv7Fv8ihfiDCAA==, tarball: https://registry.npmjs.org/@univerjs-pro/engine-formula-rust-binding-win32-x64-msvc/-/engine-formula-rust-binding-win32-x64-msvc-1.3.1.tgz}
+    resolution: {integrity: sha512-yLpF4tOOYfcNTPliaO7RILfVqb708FZ92/l1wHUZF8KaAQ8cO1XYgsitt5gzp7X17cSi18lrXv7Fv8ihfiDCAA==}
     cpu: [x64]
     os: [win32]
 
   '@univerjs-pro/engine-formula-rust-binding@1.3.1':
-    resolution: {integrity: sha512-azidl9DekXTWEuGakR+fSD9Qm5oluZ2YVLRawhCcb+90gOvHHxMJFj8EIRlluVzeWJPJrMT/e2hm0n2XfVr12g==, tarball: https://registry.npmjs.org/@univerjs-pro/engine-formula-rust-binding/-/engine-formula-rust-binding-1.3.1.tgz}
+    resolution: {integrity: sha512-azidl9DekXTWEuGakR+fSD9Qm5oluZ2YVLRawhCcb+90gOvHHxMJFj8EIRlluVzeWJPJrMT/e2hm0n2XfVr12g==}
 
   '@univerjs-pro/engine-formula-rust@1.6.3':
     resolution: {integrity: sha512-iLVv4zW9VBbnKJejbbWWY1mFdW22K6H3puFh+URIu8OqTQQnCtwNN5UD2BJSGa3mQc35n46eNxq5xX0tPZnFiw==}
@@ -1695,61 +1722,61 @@ packages:
       rxjs: '>=7.0.0'
 
   '@univerjs-pro/engine-formula@1.6.3':
-    resolution: {integrity: sha512-votTWGzsQw2zEvFw/A8vnFJyBfRH3MqB+Z7BTWhAeXl5S24KrY5hTo+da207R3rddArCQa8YNdDi6ZRSywR5QA==, tarball: https://registry.npmjs.org/@univerjs-pro/engine-formula/-/engine-formula-1.6.3.tgz}
+    resolution: {integrity: sha512-votTWGzsQw2zEvFw/A8vnFJyBfRH3MqB+Z7BTWhAeXl5S24KrY5hTo+da207R3rddArCQa8YNdDi6ZRSywR5QA==}
 
   '@univerjs-pro/engine-pivot@1.6.3':
-    resolution: {integrity: sha512-jyOnCqoOWzqbTtT7ENEfPBRzqYzcEJFbHyn88WFj5DTLmOc1qghNadIVFK12DubiyxQtZIqMtu/G/X79SHgPQQ==, tarball: https://registry.npmjs.org/@univerjs-pro/engine-pivot/-/engine-pivot-1.6.3.tgz}
+    resolution: {integrity: sha512-jyOnCqoOWzqbTtT7ENEfPBRzqYzcEJFbHyn88WFj5DTLmOc1qghNadIVFK12DubiyxQtZIqMtu/G/X79SHgPQQ==}
 
   '@univerjs-pro/engine-shape@1.6.3':
-    resolution: {integrity: sha512-z4FR5OvOYTbCvlQ/f97O2uwCoQDI5aKCiV92FbPdbTovRR7PhkicnprzksSjHtlCevUBrQn1D0C2+0zYXIgaGg==, tarball: https://registry.npmjs.org/@univerjs-pro/engine-shape/-/engine-shape-1.6.3.tgz}
+    resolution: {integrity: sha512-z4FR5OvOYTbCvlQ/f97O2uwCoQDI5aKCiV92FbPdbTovRR7PhkicnprzksSjHtlCevUBrQn1D0C2+0zYXIgaGg==}
 
   '@univerjs-pro/exchange-client@1.6.3':
-    resolution: {integrity: sha512-EVkc5SKWXMhGLvXktKO3/tWQZDdYorC07MZ6tAKRozs35/frN109bBOk9Ky+WNzcOIUJX1g5wLGOtyZfsPqdHw==, tarball: https://registry.npmjs.org/@univerjs-pro/exchange-client/-/exchange-client-1.6.3.tgz}
+    resolution: {integrity: sha512-EVkc5SKWXMhGLvXktKO3/tWQZDdYorC07MZ6tAKRozs35/frN109bBOk9Ky+WNzcOIUJX1g5wLGOtyZfsPqdHw==}
     peerDependencies:
       react: ^16.9.0 || ^17.0.0 || ^18.0.0 || ^19.0.0 || ^19.0.0-rc
       rxjs: '>=7.0.0'
 
   '@univerjs-pro/exchange-node-binding-darwin-arm64@1.3.1':
-    resolution: {integrity: sha512-AbwleykQqcoZTIfP0KHPIQ/nl8KQVMpiLGr9bGhkQ61KvdzpEXZPgkHjqBh6571qqGBhPyLRYXcsQ0vSGWXNjw==, tarball: https://registry.npmjs.org/@univerjs-pro/exchange-node-binding-darwin-arm64/-/exchange-node-binding-darwin-arm64-1.3.1.tgz}
+    resolution: {integrity: sha512-AbwleykQqcoZTIfP0KHPIQ/nl8KQVMpiLGr9bGhkQ61KvdzpEXZPgkHjqBh6571qqGBhPyLRYXcsQ0vSGWXNjw==}
     cpu: [arm64]
     os: [darwin]
 
   '@univerjs-pro/exchange-node-binding-darwin-x64@1.3.1':
-    resolution: {integrity: sha512-bH8udlB+qSD73lduYEDhyz/SBB53CDloP/4z4LtE8yB4exS6dCNZWVg+ZXVRlx+w5CwmodCukR1NiqGptbTZ/Q==, tarball: https://registry.npmjs.org/@univerjs-pro/exchange-node-binding-darwin-x64/-/exchange-node-binding-darwin-x64-1.3.1.tgz}
+    resolution: {integrity: sha512-bH8udlB+qSD73lduYEDhyz/SBB53CDloP/4z4LtE8yB4exS6dCNZWVg+ZXVRlx+w5CwmodCukR1NiqGptbTZ/Q==}
     cpu: [x64]
     os: [darwin]
 
   '@univerjs-pro/exchange-node-binding-linux-arm64-gnu@1.3.1':
-    resolution: {integrity: sha512-q6tHIXhkFeiEih6pBF1uuTV7mTnr4Qf6hKCDQiqjbg+lz3SwQ3ed4RmPR9wWjHvAv8c0obOVZwTfwLI/+zo4mg==, tarball: https://registry.npmjs.org/@univerjs-pro/exchange-node-binding-linux-arm64-gnu/-/exchange-node-binding-linux-arm64-gnu-1.3.1.tgz}
+    resolution: {integrity: sha512-q6tHIXhkFeiEih6pBF1uuTV7mTnr4Qf6hKCDQiqjbg+lz3SwQ3ed4RmPR9wWjHvAv8c0obOVZwTfwLI/+zo4mg==}
     cpu: [arm64]
     os: [linux]
     libc: [glibc]
 
   '@univerjs-pro/exchange-node-binding-linux-arm64-musl@1.3.1':
-    resolution: {integrity: sha512-nGiwsxTXsIH3DJ3GWW6WFlkjluT4MAs6bdnAia/kOccnTBrzjIMgo4nrxB9L5vJa2fr5xl92JI9lDeAavRolZw==, tarball: https://registry.npmjs.org/@univerjs-pro/exchange-node-binding-linux-arm64-musl/-/exchange-node-binding-linux-arm64-musl-1.3.1.tgz}
+    resolution: {integrity: sha512-nGiwsxTXsIH3DJ3GWW6WFlkjluT4MAs6bdnAia/kOccnTBrzjIMgo4nrxB9L5vJa2fr5xl92JI9lDeAavRolZw==}
     cpu: [arm64]
     os: [linux]
     libc: [musl]
 
   '@univerjs-pro/exchange-node-binding-linux-x64-gnu@1.3.1':
-    resolution: {integrity: sha512-45kVS8ixySMDd14GEtBRkGPKtzsRAxPldNMlz4Z+0dxnIjdmUxxBXq5WxTNvhNKNnw6/n8nzaHBjEZvPcNsPRQ==, tarball: https://registry.npmjs.org/@univerjs-pro/exchange-node-binding-linux-x64-gnu/-/exchange-node-binding-linux-x64-gnu-1.3.1.tgz}
+    resolution: {integrity: sha512-45kVS8ixySMDd14GEtBRkGPKtzsRAxPldNMlz4Z+0dxnIjdmUxxBXq5WxTNvhNKNnw6/n8nzaHBjEZvPcNsPRQ==}
     cpu: [x64]
     os: [linux]
     libc: [glibc]
 
   '@univerjs-pro/exchange-node-binding-linux-x64-musl@1.3.1':
-    resolution: {integrity: sha512-QHHQbUfrAzJBbUyNO/1DF73oCuA0LQvRCQAfEf7Y66iiuKA8FvJR7VfRjBEaAE3CCiDz2s+FpWOM5H+fNcVuXg==, tarball: https://registry.npmjs.org/@univerjs-pro/exchange-node-binding-linux-x64-musl/-/exchange-node-binding-linux-x64-musl-1.3.1.tgz}
+    resolution: {integrity: sha512-QHHQbUfrAzJBbUyNO/1DF73oCuA0LQvRCQAfEf7Y66iiuKA8FvJR7VfRjBEaAE3CCiDz2s+FpWOM5H+fNcVuXg==}
     cpu: [x64]
     os: [linux]
     libc: [musl]
 
   '@univerjs-pro/exchange-node-binding-win32-x64-msvc@1.3.1':
-    resolution: {integrity: sha512-drNbUYTv5k5FSuA/vofQfENvlVKqsvMiAy7g+WSY9Ys0fDIU1JbsWk7pQfi4pAavxi8T0c+keBnSnwzWRkGGGw==, tarball: https://registry.npmjs.org/@univerjs-pro/exchange-node-binding-win32-x64-msvc/-/exchange-node-binding-win32-x64-msvc-1.3.1.tgz}
+    resolution: {integrity: sha512-drNbUYTv5k5FSuA/vofQfENvlVKqsvMiAy7g+WSY9Ys0fDIU1JbsWk7pQfi4pAavxi8T0c+keBnSnwzWRkGGGw==}
     cpu: [x64]
     os: [win32]
 
   '@univerjs-pro/exchange-node-binding@1.3.1':
-    resolution: {integrity: sha512-TJHovTKrfJwWmBBx6KsQnRzis1yd1ZCbDqvkZsj8LqdScNluDSNOhsPjIX1Vg4nz3scu/zMu7pXweORxrXObUg==, tarball: https://registry.npmjs.org/@univerjs-pro/exchange-node-binding/-/exchange-node-binding-1.3.1.tgz}
+    resolution: {integrity: sha512-TJHovTKrfJwWmBBx6KsQnRzis1yd1ZCbDqvkZsj8LqdScNluDSNOhsPjIX1Vg4nz3scu/zMu7pXweORxrXObUg==}
 
   '@univerjs-pro/exchange-node@1.6.3':
     resolution: {integrity: sha512-ZdkNpK+XE5dMhFY9D94s8Q4QHOzOigP8++tP0dQR3nYKMuI3g5JPFVkHsya+lWSH0a1OSuzm00IuIBulS4tUTQ==}
@@ -1760,443 +1787,443 @@ packages:
         optional: true
 
   '@univerjs-pro/ink-ui@1.6.3':
-    resolution: {integrity: sha512-Cmjr1qDOCyVUX61eu/kltdU1V1lj/6pDKWA1+Hytfm1E0s049OX0mN6nVrufZnsgLLdFusEFaYNyx+B/6UWQ7A==, tarball: https://registry.npmjs.org/@univerjs-pro/ink-ui/-/ink-ui-1.6.3.tgz}
+    resolution: {integrity: sha512-Cmjr1qDOCyVUX61eu/kltdU1V1lj/6pDKWA1+Hytfm1E0s049OX0mN6nVrufZnsgLLdFusEFaYNyx+B/6UWQ7A==}
     peerDependencies:
       react: ^16.9.0 || ^17.0.0 || ^18.0.0 || ^19.0.0 || ^19.0.0-rc
       rxjs: '>=7.0.0'
 
   '@univerjs-pro/ink@1.6.3':
-    resolution: {integrity: sha512-ddgRySBUkKm+E5oU5SYjxq/huozL9LVcpY8oXRv+L6kpjGg8fEBO1iyy+VAlIidq+A1BEPhbnblb5wUAbXWqUg==, tarball: https://registry.npmjs.org/@univerjs-pro/ink/-/ink-1.6.3.tgz}
+    resolution: {integrity: sha512-ddgRySBUkKm+E5oU5SYjxq/huozL9LVcpY8oXRv+L6kpjGg8fEBO1iyy+VAlIidq+A1BEPhbnblb5wUAbXWqUg==}
 
   '@univerjs-pro/license@1.6.3':
-    resolution: {integrity: sha512-sEesHq4jgR3WwZGckLx56/zxGfQzojxeaje3zJJlQLoQjbvCJlaFK3OpePsFBth/VcL+6e6MpsOnAS+w3MbUWQ==, tarball: https://registry.npmjs.org/@univerjs-pro/license/-/license-1.6.3.tgz}
+    resolution: {integrity: sha512-sEesHq4jgR3WwZGckLx56/zxGfQzojxeaje3zJJlQLoQjbvCJlaFK3OpePsFBth/VcL+6e6MpsOnAS+w3MbUWQ==}
     peerDependencies:
       rxjs: '>=7.0.0'
 
   '@univerjs-pro/pdfs@1.6.3':
-    resolution: {integrity: sha512-9ZSkRmQwi+lxarRg7XOS2m4PHqXeRa89JiA9dC0iPWI0reYHZZCCI81qBT9Jlc9Sc5KGYO9eyV9M4GP3ymlF1A==, tarball: https://registry.npmjs.org/@univerjs-pro/pdfs/-/pdfs-1.6.3.tgz}
+    resolution: {integrity: sha512-9ZSkRmQwi+lxarRg7XOS2m4PHqXeRa89JiA9dC0iPWI0reYHZZCCI81qBT9Jlc9Sc5KGYO9eyV9M4GP3ymlF1A==}
 
   '@univerjs-pro/pivot-cache@1.6.3':
-    resolution: {integrity: sha512-1H99uQpEa3ZS7kP7faMeN8nWRKPrh52IfxtQpybHOfZNp4HazrNH50AYPKdKr9sYNrpM0rsom54Xf51tn6HslA==, tarball: https://registry.npmjs.org/@univerjs-pro/pivot-cache/-/pivot-cache-1.6.3.tgz}
+    resolution: {integrity: sha512-1H99uQpEa3ZS7kP7faMeN8nWRKPrh52IfxtQpybHOfZNp4HazrNH50AYPKdKr9sYNrpM0rsom54Xf51tn6HslA==}
     peerDependencies:
       '@univerjs-pro/engine-pivot': 1.6.3
       '@univerjs-pro/resources': 1.6.3
 
   '@univerjs-pro/pivot-chart@1.6.3':
-    resolution: {integrity: sha512-TAYOvXAHD+hTzdtjFbCJKGTmpH/yk8XDakxqgbilDpJz31U3sAr5kO2NoHhehd7lgNdVwdycHISYqPF5allzPQ==, tarball: https://registry.npmjs.org/@univerjs-pro/pivot-chart/-/pivot-chart-1.6.3.tgz}
+    resolution: {integrity: sha512-TAYOvXAHD+hTzdtjFbCJKGTmpH/yk8XDakxqgbilDpJz31U3sAr5kO2NoHhehd7lgNdVwdycHISYqPF5allzPQ==}
     peerDependencies:
       rxjs: '>=7.0.0'
 
   '@univerjs-pro/print@1.6.3':
-    resolution: {integrity: sha512-AK69GjqbFJzIPXiSNLln1BQGARS6AF21vumFIB0ZeEikOE1PI7meUlUoPPrQxkjHhTMJArPEC7oej1yz2Az+ag==, tarball: https://registry.npmjs.org/@univerjs-pro/print/-/print-1.6.3.tgz}
+    resolution: {integrity: sha512-AK69GjqbFJzIPXiSNLln1BQGARS6AF21vumFIB0ZeEikOE1PI7meUlUoPPrQxkjHhTMJArPEC7oej1yz2Az+ag==}
 
   '@univerjs-pro/range-preprocess@1.6.3':
-    resolution: {integrity: sha512-mHNtUh1L+mujSWe094ukkFN17VlVwjqQ/IbwdrymOFoBinfCaJLKcaRjHv8wtAgFy/tAxwuzVxPQHcVLefxlKQ==, tarball: https://registry.npmjs.org/@univerjs-pro/range-preprocess/-/range-preprocess-1.6.3.tgz}
+    resolution: {integrity: sha512-mHNtUh1L+mujSWe094ukkFN17VlVwjqQ/IbwdrymOFoBinfCaJLKcaRjHv8wtAgFy/tAxwuzVxPQHcVLefxlKQ==}
 
   '@univerjs-pro/resources@1.6.3':
-    resolution: {integrity: sha512-rSi68moRlBpmVcdDA89MhgrS77sATxBK4l9lvfVMC8VHiFLWzaCsRHr8G+ygOa0wJbU/UcqXFzyFdWHca79xIg==, tarball: https://registry.npmjs.org/@univerjs-pro/resources/-/resources-1.6.3.tgz}
+    resolution: {integrity: sha512-rSi68moRlBpmVcdDA89MhgrS77sATxBK4l9lvfVMC8VHiFLWzaCsRHr8G+ygOa0wJbU/UcqXFzyFdWHca79xIg==}
     peerDependencies:
       rxjs: '>=7.0.0'
 
   '@univerjs-pro/shape-editor-ui@1.6.3':
-    resolution: {integrity: sha512-s9eZtqK576FAe7PRL1PZgaA1cmow6l0tvJoWG/ojz+qW4iiepIC66MFb4e8ou+hiG7AcNdCa8jibtQ0g8+g6qA==, tarball: https://registry.npmjs.org/@univerjs-pro/shape-editor-ui/-/shape-editor-ui-1.6.3.tgz}
+    resolution: {integrity: sha512-s9eZtqK576FAe7PRL1PZgaA1cmow6l0tvJoWG/ojz+qW4iiepIC66MFb4e8ou+hiG7AcNdCa8jibtQ0g8+g6qA==}
     peerDependencies:
       react: ^16.9.0 || ^17.0.0 || ^18.0.0 || ^19.0.0 || ^19.0.0-rc
       rxjs: '>=7.0.0'
 
   '@univerjs-pro/shape-editor@1.6.3':
-    resolution: {integrity: sha512-Lw6lQQtYEc8DpEJaF+3wZgQs6rIJ9Xr/8Q+w0Ceee6vypLuHsj/Hwk6jMJzp2bmk6AaX4DvdyGT5rdBe1HROUw==, tarball: https://registry.npmjs.org/@univerjs-pro/shape-editor/-/shape-editor-1.6.3.tgz}
+    resolution: {integrity: sha512-Lw6lQQtYEc8DpEJaF+3wZgQs6rIJ9Xr/8Q+w0Ceee6vypLuHsj/Hwk6jMJzp2bmk6AaX4DvdyGT5rdBe1HROUw==}
     peerDependencies:
       rxjs: '>=7.0.0'
 
   '@univerjs-pro/sheets-chart-ui@1.6.3':
-    resolution: {integrity: sha512-kq28TIwQ1qrAqSBUL5bxd6Tv/SY9zNuA47fAZu5tUBXUP3FVxZbWbv2dXFbDaiWyT4uITKBORXWx9mbz0y2W7Q==, tarball: https://registry.npmjs.org/@univerjs-pro/sheets-chart-ui/-/sheets-chart-ui-1.6.3.tgz}
+    resolution: {integrity: sha512-kq28TIwQ1qrAqSBUL5bxd6Tv/SY9zNuA47fAZu5tUBXUP3FVxZbWbv2dXFbDaiWyT4uITKBORXWx9mbz0y2W7Q==}
     peerDependencies:
       react: ^16.9.0 || ^17.0.0 || ^18.0.0 || ^19.0.0 || ^19.0.0-rc
       rxjs: '>=7.0.0'
 
   '@univerjs-pro/sheets-chart@1.6.3':
-    resolution: {integrity: sha512-YjGkzNybjVJLxEgbq00VsJ0VsgQldFZ/b9fPwYaHUWI6UVkW5H9RO1ByYZO4mgQcqSXEuvJqVgmCM5t7psY9pw==, tarball: https://registry.npmjs.org/@univerjs-pro/sheets-chart/-/sheets-chart-1.6.3.tgz}
+    resolution: {integrity: sha512-YjGkzNybjVJLxEgbq00VsJ0VsgQldFZ/b9fPwYaHUWI6UVkW5H9RO1ByYZO4mgQcqSXEuvJqVgmCM5t7psY9pw==}
     peerDependencies:
       rxjs: '>=7.0.0'
 
   '@univerjs-pro/sheets-outline-ui@1.6.3':
-    resolution: {integrity: sha512-U+mqyE4GPnS7xmw/AB1/W70/YY61Cg+OWQ7fEvR1qZgYQCanjX595chzMM0jz7q7X19pPgMXnkgx01DMES0QoA==, tarball: https://registry.npmjs.org/@univerjs-pro/sheets-outline-ui/-/sheets-outline-ui-1.6.3.tgz}
+    resolution: {integrity: sha512-U+mqyE4GPnS7xmw/AB1/W70/YY61Cg+OWQ7fEvR1qZgYQCanjX595chzMM0jz7q7X19pPgMXnkgx01DMES0QoA==}
     peerDependencies:
       react: ^16.9.0 || ^17.0.0 || ^18.0.0 || ^19.0.0 || ^19.0.0-rc
       rxjs: '>=7.0.0'
 
   '@univerjs-pro/sheets-outline@1.6.3':
-    resolution: {integrity: sha512-2C1QQ0OLjep84ji5OO6jVeuSjJwLC1ahAhIUZ2JfUf6L9VZfHmmdTAfpfFUnduJVtKqlas6cPQYpbSLPJlOckg==, tarball: https://registry.npmjs.org/@univerjs-pro/sheets-outline/-/sheets-outline-1.6.3.tgz}
+    resolution: {integrity: sha512-2C1QQ0OLjep84ji5OO6jVeuSjJwLC1ahAhIUZ2JfUf6L9VZfHmmdTAfpfFUnduJVtKqlas6cPQYpbSLPJlOckg==}
     peerDependencies:
       rxjs: '>=7.0.0'
 
   '@univerjs-pro/sheets-pivot-chart@1.6.3':
-    resolution: {integrity: sha512-9GRDEdcpH1rvg/Vwb3t5tQeuyZ7zVfbJpH0tMC0CrDotbAE1dZ/HRBifT5mo3d5UVgszoWsfD/ybibl7KRKNmA==, tarball: https://registry.npmjs.org/@univerjs-pro/sheets-pivot-chart/-/sheets-pivot-chart-1.6.3.tgz}
+    resolution: {integrity: sha512-9GRDEdcpH1rvg/Vwb3t5tQeuyZ7zVfbJpH0tMC0CrDotbAE1dZ/HRBifT5mo3d5UVgszoWsfD/ybibl7KRKNmA==}
     peerDependencies:
       rxjs: '>=7.0.0'
 
   '@univerjs-pro/sheets-pivot-ui@1.6.3':
-    resolution: {integrity: sha512-RME9zwEjEv9v/jWxh58OVW2G3ZfIKIcF63gkI7p5Uq5PpJzLx3fND2pz+LgER/6us8qVdIHNrv+NPWsK+JcBlg==, tarball: https://registry.npmjs.org/@univerjs-pro/sheets-pivot-ui/-/sheets-pivot-ui-1.6.3.tgz}
+    resolution: {integrity: sha512-RME9zwEjEv9v/jWxh58OVW2G3ZfIKIcF63gkI7p5Uq5PpJzLx3fND2pz+LgER/6us8qVdIHNrv+NPWsK+JcBlg==}
     peerDependencies:
       react: ^16.9.0 || ^17.0.0 || ^18.0.0 || ^19.0.0 || ^19.0.0-rc
       rxjs: '>=7.0.0'
 
   '@univerjs-pro/sheets-pivot@1.6.3':
-    resolution: {integrity: sha512-YUr43qGx/nMmRz3uEviiUTCm7rouG7Qju1LqcUPhkVmb7PQH8G1ANKm2SmyY5MkfsNvbe0ZOXhGEQ7LVBiNQRg==, tarball: https://registry.npmjs.org/@univerjs-pro/sheets-pivot/-/sheets-pivot-1.6.3.tgz}
+    resolution: {integrity: sha512-YUr43qGx/nMmRz3uEviiUTCm7rouG7Qju1LqcUPhkVmb7PQH8G1ANKm2SmyY5MkfsNvbe0ZOXhGEQ7LVBiNQRg==}
     peerDependencies:
       rxjs: '>=7.0.0'
 
   '@univerjs-pro/sheets-print@1.6.3':
-    resolution: {integrity: sha512-hFUk4QuV7EOnRXxG+KCmllzDEqd7QVR08KQDeyLtdUFJpFzZoAYfn6yD47HF/RGTBhL7F2nMnuEkNWj7EXAIjw==, tarball: https://registry.npmjs.org/@univerjs-pro/sheets-print/-/sheets-print-1.6.3.tgz}
+    resolution: {integrity: sha512-hFUk4QuV7EOnRXxG+KCmllzDEqd7QVR08KQDeyLtdUFJpFzZoAYfn6yD47HF/RGTBhL7F2nMnuEkNWj7EXAIjw==}
     peerDependencies:
       react: ^16.9.0 || ^17.0.0 || ^18.0.0 || ^19.0.0 || ^19.0.0-rc
       rxjs: '>=7.0.0'
 
   '@univerjs-pro/sheets-shape-ui@1.6.3':
-    resolution: {integrity: sha512-rb9/RTw9NmJr0m7rEKrsyJ7cXUbOI0ElsU1VwLwjdzzUBS2NIuq7+NGkrIQYYQvU0F+LjxjKly7OydmiOMy6jA==, tarball: https://registry.npmjs.org/@univerjs-pro/sheets-shape-ui/-/sheets-shape-ui-1.6.3.tgz}
+    resolution: {integrity: sha512-rb9/RTw9NmJr0m7rEKrsyJ7cXUbOI0ElsU1VwLwjdzzUBS2NIuq7+NGkrIQYYQvU0F+LjxjKly7OydmiOMy6jA==}
     peerDependencies:
       react: ^16.9.0 || ^17.0.0 || ^18.0.0 || ^19.0.0 || ^19.0.0-rc
       rxjs: '>=7.0.0'
 
   '@univerjs-pro/sheets-shape@1.6.3':
-    resolution: {integrity: sha512-QDju60kAabwrZKArJDbXniZc1ovWhsb4UP+DagltZ3FgXykbR0EOQ3G7Q78fqHXgPe8D1jwFzaaG7usMbQ7tiw==, tarball: https://registry.npmjs.org/@univerjs-pro/sheets-shape/-/sheets-shape-1.6.3.tgz}
+    resolution: {integrity: sha512-QDju60kAabwrZKArJDbXniZc1ovWhsb4UP+DagltZ3FgXykbR0EOQ3G7Q78fqHXgPe8D1jwFzaaG7usMbQ7tiw==}
 
   '@univerjs-pro/sheets-slicer-ui@1.6.3':
-    resolution: {integrity: sha512-TvgEzWv5ejTOz6YBoFkWxbMzXDWOZVcGjghEU9skjytYu/HirpH4AdTfIaDr1eA5xnxHG6R+MIAIaSSDFOFMlA==, tarball: https://registry.npmjs.org/@univerjs-pro/sheets-slicer-ui/-/sheets-slicer-ui-1.6.3.tgz}
+    resolution: {integrity: sha512-TvgEzWv5ejTOz6YBoFkWxbMzXDWOZVcGjghEU9skjytYu/HirpH4AdTfIaDr1eA5xnxHG6R+MIAIaSSDFOFMlA==}
     peerDependencies:
       react: ^16.9.0 || ^17.0.0 || ^18.0.0 || ^19.0.0 || ^19.0.0-rc
       rxjs: '>=7.0.0'
 
   '@univerjs-pro/sheets-slicer@1.6.3':
-    resolution: {integrity: sha512-16QLBJHr7DHYPJmmEVUJkjApY1QCwPEc210TuyiNuTQ8kNsGEpWU+0Eg/MI0W6ANDXmVwQKY+dfT3SsFkMXpJg==, tarball: https://registry.npmjs.org/@univerjs-pro/sheets-slicer/-/sheets-slicer-1.6.3.tgz}
+    resolution: {integrity: sha512-16QLBJHr7DHYPJmmEVUJkjApY1QCwPEc210TuyiNuTQ8kNsGEpWU+0Eg/MI0W6ANDXmVwQKY+dfT3SsFkMXpJg==}
     peerDependencies:
       rxjs: '>=7.0.0'
 
   '@univerjs-pro/sheets-sparkline-ui@1.6.3':
-    resolution: {integrity: sha512-68n1pb7+FdhcvsP9ao0LeJUwqzmz1vDResPw3Gq7sVeNgSvSK4pqGF2XGNlM0uJkAuK3v6KrxPTJ8js67HkTOw==, tarball: https://registry.npmjs.org/@univerjs-pro/sheets-sparkline-ui/-/sheets-sparkline-ui-1.6.3.tgz}
+    resolution: {integrity: sha512-68n1pb7+FdhcvsP9ao0LeJUwqzmz1vDResPw3Gq7sVeNgSvSK4pqGF2XGNlM0uJkAuK3v6KrxPTJ8js67HkTOw==}
     peerDependencies:
       react: ^16.9.0 || ^17.0.0 || ^18.0.0 || ^19.0.0 || ^19.0.0-rc
       rxjs: '>=7.0.0'
 
   '@univerjs-pro/sheets-sparkline@1.6.3':
-    resolution: {integrity: sha512-jvk4LGJ17hV1OF7enNz41e2hZLe1VNX5G+pXF3ikcr6004GgOVEBFs9FQ5TbwwQexJtXjsGf5158M4kIvCKkiw==, tarball: https://registry.npmjs.org/@univerjs-pro/sheets-sparkline/-/sheets-sparkline-1.6.3.tgz}
+    resolution: {integrity: sha512-jvk4LGJ17hV1OF7enNz41e2hZLe1VNX5G+pXF3ikcr6004GgOVEBFs9FQ5TbwwQexJtXjsGf5158M4kIvCKkiw==}
     peerDependencies:
       rxjs: '>=7.0.0'
 
   '@univerjs-pro/slicer@1.6.3':
-    resolution: {integrity: sha512-4Zp21/WoPHvHF6tS8NdMiQFbb/LWFt5SVhc9O2br+1MoU2Cv5DSHUm6ClLHndSGChcHl524/WFWvl6DLDQQfGg==, tarball: https://registry.npmjs.org/@univerjs-pro/slicer/-/slicer-1.6.3.tgz}
+    resolution: {integrity: sha512-4Zp21/WoPHvHF6tS8NdMiQFbb/LWFt5SVhc9O2br+1MoU2Cv5DSHUm6ClLHndSGChcHl524/WFWvl6DLDQQfGg==}
 
   '@univerjs-pro/slides-chart-ui@1.6.3':
-    resolution: {integrity: sha512-zI+h323dda8zzbOHBO7c7mFoOlWi/wc53kb1G2wGjhrUyTFAn7Nyqu56aSnQsc/PKA2y5TIiXDpi+v/dnmrWyg==, tarball: https://registry.npmjs.org/@univerjs-pro/slides-chart-ui/-/slides-chart-ui-1.6.3.tgz}
+    resolution: {integrity: sha512-zI+h323dda8zzbOHBO7c7mFoOlWi/wc53kb1G2wGjhrUyTFAn7Nyqu56aSnQsc/PKA2y5TIiXDpi+v/dnmrWyg==}
     peerDependencies:
       react: ^16.9.0 || ^17.0.0 || ^18.0.0 || ^19.0.0 || ^19.0.0-rc
       rxjs: '>=7.0.0'
 
   '@univerjs-pro/slides-chart@1.6.3':
-    resolution: {integrity: sha512-8xRnTTy4HDNrYxVX6SslcyTy9UbyvnQ1fmwA//CgDq1nJwAcyIESu3G2yA6bNidQ1H0Zj/Ze/3kJtbh2GpuuoQ==, tarball: https://registry.npmjs.org/@univerjs-pro/slides-chart/-/slides-chart-1.6.3.tgz}
+    resolution: {integrity: sha512-8xRnTTy4HDNrYxVX6SslcyTy9UbyvnQ1fmwA//CgDq1nJwAcyIESu3G2yA6bNidQ1H0Zj/Ze/3kJtbh2GpuuoQ==}
     peerDependencies:
       rxjs: '>=7.0.0'
 
   '@univerjs-pro/slides-print@1.6.3':
-    resolution: {integrity: sha512-8bh7tDQptq8iJu5az5rNh5y4k23IKVIPgKKt4fjynOveYr7gz/MnIs9nRoWGkoKSksKh80eSTkW/O+yxrtBk6Q==, tarball: https://registry.npmjs.org/@univerjs-pro/slides-print/-/slides-print-1.6.3.tgz}
+    resolution: {integrity: sha512-8bh7tDQptq8iJu5az5rNh5y4k23IKVIPgKKt4fjynOveYr7gz/MnIs9nRoWGkoKSksKh80eSTkW/O+yxrtBk6Q==}
     peerDependencies:
       react: ^16.9.0 || ^17.0.0 || ^18.0.0 || ^19.0.0 || ^19.0.0-rc
       rxjs: '>=7.0.0'
 
   '@univerjs-pro/slides-table-ui@1.6.3':
-    resolution: {integrity: sha512-IlULLiPKTXEcXO/H0QQkhXPItGXyXszEPy4T+iKDRCKz3B3BUkevmGJ81mTcdWy7mZMtlP8nt7v88iFuYwbuqg==, tarball: https://registry.npmjs.org/@univerjs-pro/slides-table-ui/-/slides-table-ui-1.6.3.tgz}
+    resolution: {integrity: sha512-IlULLiPKTXEcXO/H0QQkhXPItGXyXszEPy4T+iKDRCKz3B3BUkevmGJ81mTcdWy7mZMtlP8nt7v88iFuYwbuqg==}
     peerDependencies:
       react: ^16.9.0 || ^17.0.0 || ^18.0.0 || ^19.0.0 || ^19.0.0-rc
       react-dom: ^16.9.0 || ^17.0.0 || ^18.0.0 || ^19.0.0 || ^19.0.0-rc
 
   '@univerjs-pro/slides-table@1.6.3':
-    resolution: {integrity: sha512-FVyERD5o6B3NPgjTuqXeUHnutCOkDJ/NohDCwwntzUSNgy4GiAUY2IPcRZqI4kMURaVekxKB4UI7HTl0bUYojQ==, tarball: https://registry.npmjs.org/@univerjs-pro/slides-table/-/slides-table-1.6.3.tgz}
+    resolution: {integrity: sha512-FVyERD5o6B3NPgjTuqXeUHnutCOkDJ/NohDCwwntzUSNgy4GiAUY2IPcRZqI4kMURaVekxKB4UI7HTl0bUYojQ==}
 
   '@univerjs-pro/slides-thread-comment@1.6.3':
-    resolution: {integrity: sha512-69ALK/WCufg0BZDzkG6dxJplmdd1L0Iooyc/h4iz0plDGME5X+6SGfx42cH0XCcR8HLk1ayJbWZ7mhAuurRvlg==, tarball: https://registry.npmjs.org/@univerjs-pro/slides-thread-comment/-/slides-thread-comment-1.6.3.tgz}
+    resolution: {integrity: sha512-69ALK/WCufg0BZDzkG6dxJplmdd1L0Iooyc/h4iz0plDGME5X+6SGfx42cH0XCcR8HLk1ayJbWZ7mhAuurRvlg==}
 
   '@univerjs-pro/slides-ui@1.6.3':
-    resolution: {integrity: sha512-y40u40avycMRys+t8guzQ/AvdtipD8xiXbL6yQ/o6O7tqHd7n7Pjcc57RXJNvWyEgjr98xRUMazKmtx7L7yXbw==, tarball: https://registry.npmjs.org/@univerjs-pro/slides-ui/-/slides-ui-1.6.3.tgz}
+    resolution: {integrity: sha512-y40u40avycMRys+t8guzQ/AvdtipD8xiXbL6yQ/o6O7tqHd7n7Pjcc57RXJNvWyEgjr98xRUMazKmtx7L7yXbw==}
     peerDependencies:
       react: ^16.9.0 || ^17.0.0 || ^18.0.0 || ^19.0.0 || ^19.0.0-rc
       react-dom: ^16.9.0 || ^17.0.0 || ^18.0.0 || ^19.0.0 || ^19.0.0-rc
       rxjs: '>=7.0.0'
 
   '@univerjs-pro/slides@1.6.3':
-    resolution: {integrity: sha512-pkWSydyMPEKqjkuSEU/2mkYirkvswKuCvLHBVgPJsE0IrvsyWLE8BYrNwDslLvy9dlvVlg3TQzTEV659apRg8g==, tarball: https://registry.npmjs.org/@univerjs-pro/slides/-/slides-1.6.3.tgz}
+    resolution: {integrity: sha512-pkWSydyMPEKqjkuSEU/2mkYirkvswKuCvLHBVgPJsE0IrvsyWLE8BYrNwDslLvy9dlvVlg3TQzTEV659apRg8g==}
     peerDependencies:
       rxjs: '>=7.0.0'
 
   '@univerjs-pro/thread-comment-resource@1.6.3':
-    resolution: {integrity: sha512-1m7gaC0ZLccMHV2adn+eInEvovLNRr9PpDJqE7u8P7Hcs65CphR+vRdJP3vPfpK1+tTUtCfmXCkN1bJE1HM14Q==, tarball: https://registry.npmjs.org/@univerjs-pro/thread-comment-resource/-/thread-comment-resource-1.6.3.tgz}
+    resolution: {integrity: sha512-1m7gaC0ZLccMHV2adn+eInEvovLNRr9PpDJqE7u8P7Hcs65CphR+vRdJP3vPfpK1+tTUtCfmXCkN1bJE1HM14Q==}
 
   '@univerjs/core@1.6.3':
-    resolution: {integrity: sha512-N3R0yTji4U0P9lgsOKECGc54SwsKautVkWti3oNaMtKwpo4fHA4eIPWJyIAmoX6creVXZRldD9BN04LjYsluZw==, tarball: https://registry.npmjs.org/@univerjs/core/-/core-1.6.3.tgz}
+    resolution: {integrity: sha512-N3R0yTji4U0P9lgsOKECGc54SwsKautVkWti3oNaMtKwpo4fHA4eIPWJyIAmoX6creVXZRldD9BN04LjYsluZw==}
     peerDependencies:
       rxjs: '>=7.0.0'
 
   '@univerjs/data-validation@1.6.3':
-    resolution: {integrity: sha512-Xsq5x34m9YM7ACHFKJVwGjdm3ab4viCAFAEBlbBh2B/HsMsExhTb0f6lFqHPbut2RL6u/L9eKMFYimG+wiYKcQ==, tarball: https://registry.npmjs.org/@univerjs/data-validation/-/data-validation-1.6.3.tgz}
+    resolution: {integrity: sha512-Xsq5x34m9YM7ACHFKJVwGjdm3ab4viCAFAEBlbBh2B/HsMsExhTb0f6lFqHPbut2RL6u/L9eKMFYimG+wiYKcQ==}
     peerDependencies:
       rxjs: '>=7.0.0'
 
   '@univerjs/design@1.6.3':
-    resolution: {integrity: sha512-TLXskds6lqtjtNxu9HLa3r2eywd3o7Pj9dTSPbgnn16pCBHRulm2+I1UUbJbejS2kyN43p3RDHys3FAJZISCcw==, tarball: https://registry.npmjs.org/@univerjs/design/-/design-1.6.3.tgz}
+    resolution: {integrity: sha512-TLXskds6lqtjtNxu9HLa3r2eywd3o7Pj9dTSPbgnn16pCBHRulm2+I1UUbJbejS2kyN43p3RDHys3FAJZISCcw==}
     peerDependencies:
       react: ^16.9.0 || ^17.0.0 || ^18.0.0 || ^19.0.0 || ^19.0.0-rc
       react-dom: ^16.9.0 || ^17.0.0 || ^18.0.0 || ^19.0.0 || ^19.0.0-rc
 
   '@univerjs/docs-drawing-ui@1.6.3':
-    resolution: {integrity: sha512-vsJNzYd2tR8EC3YGbuU5gc/MhS/F/xoNPTixpfRtFf5/1j0DpjCDZDFQdkf/Z22g/fIRkJSI6QvG7wPsV2kKBQ==, tarball: https://registry.npmjs.org/@univerjs/docs-drawing-ui/-/docs-drawing-ui-1.6.3.tgz}
+    resolution: {integrity: sha512-vsJNzYd2tR8EC3YGbuU5gc/MhS/F/xoNPTixpfRtFf5/1j0DpjCDZDFQdkf/Z22g/fIRkJSI6QvG7wPsV2kKBQ==}
     peerDependencies:
       react: ^16.9.0 || ^17.0.0 || ^18.0.0 || ^19.0.0 || ^19.0.0-rc
       rxjs: '>=7.0.0'
 
   '@univerjs/docs-drawing@1.6.3':
-    resolution: {integrity: sha512-wtydLPgE0dXU7V+Ry/Y3j8C47g5Z8kuR/XHbKAedwfiyAgW8O1OIHgQJzLV5dj2fRYhhnPrF0su5lA7zWXq1sg==, tarball: https://registry.npmjs.org/@univerjs/docs-drawing/-/docs-drawing-1.6.3.tgz}
+    resolution: {integrity: sha512-wtydLPgE0dXU7V+Ry/Y3j8C47g5Z8kuR/XHbKAedwfiyAgW8O1OIHgQJzLV5dj2fRYhhnPrF0su5lA7zWXq1sg==}
 
   '@univerjs/docs-hyper-link-ui@1.6.3':
-    resolution: {integrity: sha512-DIQbVSudltc7frYpmwL+Bb9TNHJxlZmHmS+lIqni9c7NS1Hpp/heAGGcm2tmAaMzztcf3E8Y36eS5i564yQaqA==, tarball: https://registry.npmjs.org/@univerjs/docs-hyper-link-ui/-/docs-hyper-link-ui-1.6.3.tgz}
+    resolution: {integrity: sha512-DIQbVSudltc7frYpmwL+Bb9TNHJxlZmHmS+lIqni9c7NS1Hpp/heAGGcm2tmAaMzztcf3E8Y36eS5i564yQaqA==}
     peerDependencies:
       react: ^16.9.0 || ^17.0.0 || ^18.0.0 || ^19.0.0 || ^19.0.0-rc
       rxjs: '>=7.0.0'
 
   '@univerjs/docs-hyper-link@1.6.3':
-    resolution: {integrity: sha512-2WaLgDu5nd84dCxMCDg4mmzGuTmQ5VK4Prio6W0Ko1uWWqTDvsnz70CZQ4WvkLUFDmgYp30Gx1QGfDCKsrOziQ==, tarball: https://registry.npmjs.org/@univerjs/docs-hyper-link/-/docs-hyper-link-1.6.3.tgz}
+    resolution: {integrity: sha512-2WaLgDu5nd84dCxMCDg4mmzGuTmQ5VK4Prio6W0Ko1uWWqTDvsnz70CZQ4WvkLUFDmgYp30Gx1QGfDCKsrOziQ==}
 
   '@univerjs/docs-thread-comment-ui@1.6.3':
-    resolution: {integrity: sha512-Ub0Ny9sQ4chcZ5Ncji6CdQ3UkJ9CWuSNGYX0+dgWRVgx6zMcjgZk2fdWO2oDlj9EBycWZyoS9A/tf0XSdlcIQg==, tarball: https://registry.npmjs.org/@univerjs/docs-thread-comment-ui/-/docs-thread-comment-ui-1.6.3.tgz}
+    resolution: {integrity: sha512-Ub0Ny9sQ4chcZ5Ncji6CdQ3UkJ9CWuSNGYX0+dgWRVgx6zMcjgZk2fdWO2oDlj9EBycWZyoS9A/tf0XSdlcIQg==}
     peerDependencies:
       react: ^16.9.0 || ^17.0.0 || ^18.0.0 || ^19.0.0 || ^19.0.0-rc
       rxjs: '>=7.0.0'
 
   '@univerjs/docs-thread-comment@1.6.3':
-    resolution: {integrity: sha512-nsNd1dUAaJvOoC6SWQdiw+APm0Ef8pOI9N5i1cFmqd8SRfMaeS6YLvPiLJPSSgTIvzkEsmF/r2AT4a01SiyOUA==, tarball: https://registry.npmjs.org/@univerjs/docs-thread-comment/-/docs-thread-comment-1.6.3.tgz}
+    resolution: {integrity: sha512-nsNd1dUAaJvOoC6SWQdiw+APm0Ef8pOI9N5i1cFmqd8SRfMaeS6YLvPiLJPSSgTIvzkEsmF/r2AT4a01SiyOUA==}
 
   '@univerjs/docs-ui@1.6.3':
-    resolution: {integrity: sha512-oCHblLdB2PlpIJdv1bSqwGXe+qL7dX6irvKP0qfMws/94Ba/CL0jgLTDf1/mLdWPEESZ8nSkLp3ubWf2e7mlfQ==, tarball: https://registry.npmjs.org/@univerjs/docs-ui/-/docs-ui-1.6.3.tgz}
+    resolution: {integrity: sha512-oCHblLdB2PlpIJdv1bSqwGXe+qL7dX6irvKP0qfMws/94Ba/CL0jgLTDf1/mLdWPEESZ8nSkLp3ubWf2e7mlfQ==}
     peerDependencies:
       react: ^16.9.0 || ^17.0.0 || ^18.0.0 || ^19.0.0 || ^19.0.0-rc
       rxjs: '>=7.0.0'
 
   '@univerjs/docs@1.6.3':
-    resolution: {integrity: sha512-BJ+goUeW7j9+CcrEI0DP8NoXaUbyKfLJ2Rdvgoamhtiv+6y7C/IUhwcHquXk9cQEy8qiwUdIwrYCv1kezSBBbg==, tarball: https://registry.npmjs.org/@univerjs/docs/-/docs-1.6.3.tgz}
+    resolution: {integrity: sha512-BJ+goUeW7j9+CcrEI0DP8NoXaUbyKfLJ2Rdvgoamhtiv+6y7C/IUhwcHquXk9cQEy8qiwUdIwrYCv1kezSBBbg==}
     peerDependencies:
       rxjs: '>=7.0.0'
 
   '@univerjs/drawing-ui@1.6.3':
-    resolution: {integrity: sha512-zNI323zf73xwQVE7LR48ut1ehfl3LNuN6YigtvNKr4hAdhffzohpdxh/mYjNBWdR1NrQMdwYdNO6bB8+hQ+YGw==, tarball: https://registry.npmjs.org/@univerjs/drawing-ui/-/drawing-ui-1.6.3.tgz}
+    resolution: {integrity: sha512-zNI323zf73xwQVE7LR48ut1ehfl3LNuN6YigtvNKr4hAdhffzohpdxh/mYjNBWdR1NrQMdwYdNO6bB8+hQ+YGw==}
     peerDependencies:
       react: ^16.9.0 || ^17.0.0 || ^18.0.0 || ^19.0.0 || ^19.0.0-rc
       rxjs: '>=7.0.0'
 
   '@univerjs/drawing@1.6.3':
-    resolution: {integrity: sha512-10KgS7aLtcSUtB4PTBsIYHLMtRYzG27g2BsvPFclEE22ErbF3ttga6Ca35JZMkrWYTTdhyISqebp7tDAWXsqug==, tarball: https://registry.npmjs.org/@univerjs/drawing/-/drawing-1.6.3.tgz}
+    resolution: {integrity: sha512-10KgS7aLtcSUtB4PTBsIYHLMtRYzG27g2BsvPFclEE22ErbF3ttga6Ca35JZMkrWYTTdhyISqebp7tDAWXsqug==}
     peerDependencies:
       rxjs: '>=7.0.0'
 
   '@univerjs/engine-formula@1.6.3':
-    resolution: {integrity: sha512-FT7LPnXi56CXK2ltPCmtxl7mvf7XmlBwp01kv9aMGLjM0vbJqkGVrCqVhdnzh7ePhiYByl1qJuXjnba3FppDig==, tarball: https://registry.npmjs.org/@univerjs/engine-formula/-/engine-formula-1.6.3.tgz}
+    resolution: {integrity: sha512-FT7LPnXi56CXK2ltPCmtxl7mvf7XmlBwp01kv9aMGLjM0vbJqkGVrCqVhdnzh7ePhiYByl1qJuXjnba3FppDig==}
     peerDependencies:
       rxjs: '>=7.0.0'
 
   '@univerjs/engine-render@1.6.3':
-    resolution: {integrity: sha512-Gw4KCCiffX8Ku7a5fD38losbG7i97uh+/mJ1IZJVRtncRxWUxaxzt43uODvt9mC+Dv19LwtEVID7+02UYhX/uw==, tarball: https://registry.npmjs.org/@univerjs/engine-render/-/engine-render-1.6.3.tgz}
+    resolution: {integrity: sha512-Gw4KCCiffX8Ku7a5fD38losbG7i97uh+/mJ1IZJVRtncRxWUxaxzt43uODvt9mC+Dv19LwtEVID7+02UYhX/uw==}
     peerDependencies:
       rxjs: '>=7.0.0'
 
   '@univerjs/find-replace@1.6.3':
-    resolution: {integrity: sha512-5qF45B0kuUy3nMnWOvgWMFFTYhg14/v5FaCITX+nNsQGQfNfHotZD/iHGKzigcDJ67pBmFyqBDLzTXqc5hbeyA==, tarball: https://registry.npmjs.org/@univerjs/find-replace/-/find-replace-1.6.3.tgz}
+    resolution: {integrity: sha512-5qF45B0kuUy3nMnWOvgWMFFTYhg14/v5FaCITX+nNsQGQfNfHotZD/iHGKzigcDJ67pBmFyqBDLzTXqc5hbeyA==}
     peerDependencies:
       react: ^16.9.0 || ^17.0.0 || ^18.0.0 || ^19.0.0 || ^19.0.0-rc
       rxjs: '>=7.0.0'
 
   '@univerjs/icons-svg@1.50.0':
-    resolution: {integrity: sha512-3PiGTVNOK82qYgJ+NvUUPJd+vZA7sdfDMyFdA3AckWwa8W18TYj3vg+NfSRCisu0lncABXDOHutWuUaKXETXHw==, tarball: https://registry.npmjs.org/@univerjs/icons-svg/-/icons-svg-1.50.0.tgz}
+    resolution: {integrity: sha512-3PiGTVNOK82qYgJ+NvUUPJd+vZA7sdfDMyFdA3AckWwa8W18TYj3vg+NfSRCisu0lncABXDOHutWuUaKXETXHw==}
 
   '@univerjs/icons@1.50.0':
-    resolution: {integrity: sha512-U4tzO8UmqpXgsD0q/UwCT1IxPeT8LWNbPxAtD/mzm1XaLMhwfGrVwbGudk86hCiMHxR1B1BGo2RQojbI95Y2jg==, tarball: https://registry.npmjs.org/@univerjs/icons/-/icons-1.50.0.tgz}
+    resolution: {integrity: sha512-U4tzO8UmqpXgsD0q/UwCT1IxPeT8LWNbPxAtD/mzm1XaLMhwfGrVwbGudk86hCiMHxR1B1BGo2RQojbI95Y2jg==}
     peerDependencies:
       react: '*'
       react-dom: '*'
 
   '@univerjs/network@1.6.3':
-    resolution: {integrity: sha512-BE7ZjmkgjH00WguORbmHl+umMmu+Y6hdCx0QwAo0r6tnvG3KOlmjn/kX6TUF9/e1DlZZJPMj/p9kIRhdHXD9kA==, tarball: https://registry.npmjs.org/@univerjs/network/-/network-1.6.3.tgz}
+    resolution: {integrity: sha512-BE7ZjmkgjH00WguORbmHl+umMmu+Y6hdCx0QwAo0r6tnvG3KOlmjn/kX6TUF9/e1DlZZJPMj/p9kIRhdHXD9kA==}
     peerDependencies:
       rxjs: '>=7.0.0'
 
   '@univerjs/presets@1.6.3':
-    resolution: {integrity: sha512-gEmxVethGjIHXOA5ZLe8rvSI+PBxGBiJvhoFim8hBtjZHhB46K9HxT+1WqzqMIcR/bAVQFfSla5QOf1JIgMkTA==, tarball: https://registry.npmjs.org/@univerjs/presets/-/presets-1.6.3.tgz}
+    resolution: {integrity: sha512-gEmxVethGjIHXOA5ZLe8rvSI+PBxGBiJvhoFim8hBtjZHhB46K9HxT+1WqzqMIcR/bAVQFfSla5QOf1JIgMkTA==}
 
   '@univerjs/protocol@1.6.3':
-    resolution: {integrity: sha512-TbJiOy4Dy9bWy6SDyXdS7eTyxjRv6kDXfJJ4F5bnlJWsZXnUgpFxqYI3tPzxfcMcM2lDWPdL5qdLwWRXrTfasQ==, tarball: https://registry.npmjs.org/@univerjs/protocol/-/protocol-1.6.3.tgz}
+    resolution: {integrity: sha512-TbJiOy4Dy9bWy6SDyXdS7eTyxjRv6kDXfJJ4F5bnlJWsZXnUgpFxqYI3tPzxfcMcM2lDWPdL5qdLwWRXrTfasQ==}
 
   '@univerjs/rpc@1.6.3':
-    resolution: {integrity: sha512-FcYJgGzb+Li0GTVJgFwLNsj62SpQBXsY4Qj4FcrXhTH/Tdvvpp2eZ7Q7wFhIHAdO/zQ1LFuv+ToxygRzlYE1Fw==, tarball: https://registry.npmjs.org/@univerjs/rpc/-/rpc-1.6.3.tgz}
+    resolution: {integrity: sha512-FcYJgGzb+Li0GTVJgFwLNsj62SpQBXsY4Qj4FcrXhTH/Tdvvpp2eZ7Q7wFhIHAdO/zQ1LFuv+ToxygRzlYE1Fw==}
     peerDependencies:
       rxjs: '>=7.0.0'
 
   '@univerjs/sheets-conditional-formatting-ui@1.6.3':
-    resolution: {integrity: sha512-AjmkYc+4vswZS4Pm9t57n+STEGzCI3/rowhpRwE/g6aui1nLAaKhVDgkwVpYyr1gzWzAk59gM6gEDRkIO2zgQQ==, tarball: https://registry.npmjs.org/@univerjs/sheets-conditional-formatting-ui/-/sheets-conditional-formatting-ui-1.6.3.tgz}
+    resolution: {integrity: sha512-AjmkYc+4vswZS4Pm9t57n+STEGzCI3/rowhpRwE/g6aui1nLAaKhVDgkwVpYyr1gzWzAk59gM6gEDRkIO2zgQQ==}
     peerDependencies:
       react: ^16.9.0 || ^17.0.0 || ^18.0.0 || ^19.0.0 || ^19.0.0-rc
       rxjs: '>=7.0.0'
 
   '@univerjs/sheets-conditional-formatting@1.6.3':
-    resolution: {integrity: sha512-DaOjleF6J7u13F0OJWlLjKLr+VrlSRv4hsUFiTaDcO21oiIJIMvwGcMg9+kyHj71wHU4c12xz4OV0aFzY5OEYQ==, tarball: https://registry.npmjs.org/@univerjs/sheets-conditional-formatting/-/sheets-conditional-formatting-1.6.3.tgz}
+    resolution: {integrity: sha512-DaOjleF6J7u13F0OJWlLjKLr+VrlSRv4hsUFiTaDcO21oiIJIMvwGcMg9+kyHj71wHU4c12xz4OV0aFzY5OEYQ==}
     peerDependencies:
       rxjs: '>=7.0.0'
 
   '@univerjs/sheets-crosshair-highlight@1.6.3':
-    resolution: {integrity: sha512-6/XoYG4nnMMd/AnpxxirG0aD5DWB0S8XyDIWkU6T56heGayDJrrMENtKItzTkyCKD/my9pY6s/8c8RuTgXrROQ==, tarball: https://registry.npmjs.org/@univerjs/sheets-crosshair-highlight/-/sheets-crosshair-highlight-1.6.3.tgz}
+    resolution: {integrity: sha512-6/XoYG4nnMMd/AnpxxirG0aD5DWB0S8XyDIWkU6T56heGayDJrrMENtKItzTkyCKD/my9pY6s/8c8RuTgXrROQ==}
     peerDependencies:
       react: ^16.9.0 || ^17.0.0 || ^18.0.0 || ^19.0.0 || ^19.0.0-rc
       rxjs: '>=7.0.0'
 
   '@univerjs/sheets-data-validation-ui@1.6.3':
-    resolution: {integrity: sha512-Sr+/ai4J6O22ShvZq22gIJqVgKi/JRRppjBVQWGsukzLHMfyhQGQygFSdvzybmCqrdMbGWCexp4yD+mArUu5SQ==, tarball: https://registry.npmjs.org/@univerjs/sheets-data-validation-ui/-/sheets-data-validation-ui-1.6.3.tgz}
+    resolution: {integrity: sha512-Sr+/ai4J6O22ShvZq22gIJqVgKi/JRRppjBVQWGsukzLHMfyhQGQygFSdvzybmCqrdMbGWCexp4yD+mArUu5SQ==}
     peerDependencies:
       react: ^16.9.0 || ^17.0.0 || ^18.0.0 || ^19.0.0 || ^19.0.0-rc
       rxjs: '>=7.0.0'
 
   '@univerjs/sheets-data-validation@1.6.3':
-    resolution: {integrity: sha512-1N/Cd6gIDZbD/UdIpWnOJqMuPAFBqKSKBQD4zYh3JQ2SpGZCnWah5tVSBHRQvWCAuBNyW2v0ImTxGxExh3jFLQ==, tarball: https://registry.npmjs.org/@univerjs/sheets-data-validation/-/sheets-data-validation-1.6.3.tgz}
+    resolution: {integrity: sha512-1N/Cd6gIDZbD/UdIpWnOJqMuPAFBqKSKBQD4zYh3JQ2SpGZCnWah5tVSBHRQvWCAuBNyW2v0ImTxGxExh3jFLQ==}
     peerDependencies:
       rxjs: '>=7.0.0'
 
   '@univerjs/sheets-drawing-ui@1.6.3':
-    resolution: {integrity: sha512-6fCl50VcwKv3ZSb52nNzUjfCYfLssgMzoYXLBVuMRMf8XrVHVT7m2HlAEul7qE0uaA11cXHJJwtC51wxfeR1kw==, tarball: https://registry.npmjs.org/@univerjs/sheets-drawing-ui/-/sheets-drawing-ui-1.6.3.tgz}
+    resolution: {integrity: sha512-6fCl50VcwKv3ZSb52nNzUjfCYfLssgMzoYXLBVuMRMf8XrVHVT7m2HlAEul7qE0uaA11cXHJJwtC51wxfeR1kw==}
     peerDependencies:
       react: ^16.9.0 || ^17.0.0 || ^18.0.0 || ^19.0.0 || ^19.0.0-rc
       rxjs: '>=7.0.0'
 
   '@univerjs/sheets-drawing@1.6.3':
-    resolution: {integrity: sha512-xeSs9nWxA+1PPEVRJuxlRbqsS/E+DOR+ejcq/6Wpt0K2E0eQ9tDkLZJ+V/VHsV8nFSz9V4FbW97ez6TX0lJtTQ==, tarball: https://registry.npmjs.org/@univerjs/sheets-drawing/-/sheets-drawing-1.6.3.tgz}
+    resolution: {integrity: sha512-xeSs9nWxA+1PPEVRJuxlRbqsS/E+DOR+ejcq/6Wpt0K2E0eQ9tDkLZJ+V/VHsV8nFSz9V4FbW97ez6TX0lJtTQ==}
 
   '@univerjs/sheets-filter-ui@1.6.3':
-    resolution: {integrity: sha512-ocmsonAQZC/IYabr16XpRiRcPsZ6pW8bHvyZPmxZilf4LHSnMkn+RyQe4dVbr1WeKtc51EIQleVVd/wqo1chYw==, tarball: https://registry.npmjs.org/@univerjs/sheets-filter-ui/-/sheets-filter-ui-1.6.3.tgz}
+    resolution: {integrity: sha512-ocmsonAQZC/IYabr16XpRiRcPsZ6pW8bHvyZPmxZilf4LHSnMkn+RyQe4dVbr1WeKtc51EIQleVVd/wqo1chYw==}
     peerDependencies:
       react: ^16.9.0 || ^17.0.0 || ^18.0.0 || ^19.0.0 || ^19.0.0-rc
       rxjs: '>=7.0.0'
 
   '@univerjs/sheets-filter@1.6.3':
-    resolution: {integrity: sha512-FUpVFn/3BcXgMSGXCoNebh7SQ9tKfrgdDeYQGM0RLMlJu2hwzg2mCp7iAtPkpsQsyUXY3Y4A0lpHj0gbLkVudg==, tarball: https://registry.npmjs.org/@univerjs/sheets-filter/-/sheets-filter-1.6.3.tgz}
+    resolution: {integrity: sha512-FUpVFn/3BcXgMSGXCoNebh7SQ9tKfrgdDeYQGM0RLMlJu2hwzg2mCp7iAtPkpsQsyUXY3Y4A0lpHj0gbLkVudg==}
     peerDependencies:
       rxjs: '>=7.0.0'
 
   '@univerjs/sheets-find-replace@1.6.3':
-    resolution: {integrity: sha512-FpGgRad68OZUbNaN+wsK4yjf8T9CqPZNitGMt0u2kwBkDw2DmiIZaT37jDQX3nuOKHLtTusg46IqjNNKq4QLiQ==, tarball: https://registry.npmjs.org/@univerjs/sheets-find-replace/-/sheets-find-replace-1.6.3.tgz}
+    resolution: {integrity: sha512-FpGgRad68OZUbNaN+wsK4yjf8T9CqPZNitGMt0u2kwBkDw2DmiIZaT37jDQX3nuOKHLtTusg46IqjNNKq4QLiQ==}
     peerDependencies:
       rxjs: '>=7.0.0'
 
   '@univerjs/sheets-formula-ui@1.6.3':
-    resolution: {integrity: sha512-oBLw0/orE1Xt3HIqJzeOvfkHvK/MGgp5ajKxvkApEDZ88fu+NIGKM4AIqwH2Na+jelLMqM7GUAG86bY14X84gg==, tarball: https://registry.npmjs.org/@univerjs/sheets-formula-ui/-/sheets-formula-ui-1.6.3.tgz}
+    resolution: {integrity: sha512-oBLw0/orE1Xt3HIqJzeOvfkHvK/MGgp5ajKxvkApEDZ88fu+NIGKM4AIqwH2Na+jelLMqM7GUAG86bY14X84gg==}
     peerDependencies:
       react: ^16.9.0 || ^17.0.0 || ^18.0.0 || ^19.0.0 || ^19.0.0-rc
       react-dom: ^16.9.0 || ^17.0.0 || ^18.0.0 || ^19.0.0 || ^19.0.0-rc
       rxjs: '>=7.0.0'
 
   '@univerjs/sheets-formula@1.6.3':
-    resolution: {integrity: sha512-HnZbHxI86RyH+N42Him7bfGVOuYMYOpQ4djtbqfp7AQJt075mwsYRpM8lWMfU/It/eocUIj3IvK+XLJ5uH+F6Q==, tarball: https://registry.npmjs.org/@univerjs/sheets-formula/-/sheets-formula-1.6.3.tgz}
+    resolution: {integrity: sha512-HnZbHxI86RyH+N42Him7bfGVOuYMYOpQ4djtbqfp7AQJt075mwsYRpM8lWMfU/It/eocUIj3IvK+XLJ5uH+F6Q==}
     peerDependencies:
       rxjs: '>=7.0.0'
 
   '@univerjs/sheets-hyper-link-ui@1.6.3':
-    resolution: {integrity: sha512-CYtGXa41m6aa474tHoOTwsmRarwpJOr7E4yUKqIsSmbxohAwcMweUIqdHD/JAxZdlEjuG4eMRhale8xKEtx8KQ==, tarball: https://registry.npmjs.org/@univerjs/sheets-hyper-link-ui/-/sheets-hyper-link-ui-1.6.3.tgz}
+    resolution: {integrity: sha512-CYtGXa41m6aa474tHoOTwsmRarwpJOr7E4yUKqIsSmbxohAwcMweUIqdHD/JAxZdlEjuG4eMRhale8xKEtx8KQ==}
     peerDependencies:
       react: ^16.9.0 || ^17.0.0 || ^18.0.0 || ^19.0.0 || ^19.0.0-rc
       rxjs: '>=7.0.0'
 
   '@univerjs/sheets-hyper-link@1.6.3':
-    resolution: {integrity: sha512-H4Ct0bmOJU5lYDEUKXLB2jHEf0uGgJaFNQQSDAHM8XAb+aL/ojtb3Jzf7xXXpBXRvbMCdJ+70OUZxXFVSRmCEw==, tarball: https://registry.npmjs.org/@univerjs/sheets-hyper-link/-/sheets-hyper-link-1.6.3.tgz}
+    resolution: {integrity: sha512-H4Ct0bmOJU5lYDEUKXLB2jHEf0uGgJaFNQQSDAHM8XAb+aL/ojtb3Jzf7xXXpBXRvbMCdJ+70OUZxXFVSRmCEw==}
     peerDependencies:
       rxjs: '>=7.0.0'
 
   '@univerjs/sheets-note-ui@1.6.3':
-    resolution: {integrity: sha512-4y1wvHaWMDNlyqKuc55rPTKfBaS+FkF+nXjh8HrQDuuYOnZnYoTtZKzkpysDJce9zGiXbNKsVpgFMahk41C7LA==, tarball: https://registry.npmjs.org/@univerjs/sheets-note-ui/-/sheets-note-ui-1.6.3.tgz}
+    resolution: {integrity: sha512-4y1wvHaWMDNlyqKuc55rPTKfBaS+FkF+nXjh8HrQDuuYOnZnYoTtZKzkpysDJce9zGiXbNKsVpgFMahk41C7LA==}
     peerDependencies:
       react: ^16.9.0 || ^17.0.0 || ^18.0.0 || ^19.0.0 || ^19.0.0-rc
       rxjs: '>=7.0.0'
 
   '@univerjs/sheets-note@1.6.3':
-    resolution: {integrity: sha512-furr3NiIe0Gw94RHzZFSAP+n0mEQhhf9zYcyz68A/VICXSRFxHFyeWwqXpBjBioBTyt7xMnrPv/hq980itIiYA==, tarball: https://registry.npmjs.org/@univerjs/sheets-note/-/sheets-note-1.6.3.tgz}
+    resolution: {integrity: sha512-furr3NiIe0Gw94RHzZFSAP+n0mEQhhf9zYcyz68A/VICXSRFxHFyeWwqXpBjBioBTyt7xMnrPv/hq980itIiYA==}
     peerDependencies:
       rxjs: '>=7.0.0'
 
   '@univerjs/sheets-numfmt-ui@1.6.3':
-    resolution: {integrity: sha512-K7x2rjx8WaTMLPrlkdQjtTgnqYUqVaM8p82gJE2h3audYH/GwOng0zldiXr1U7CzwbLUEIocSzbZHyYIUgVf/g==, tarball: https://registry.npmjs.org/@univerjs/sheets-numfmt-ui/-/sheets-numfmt-ui-1.6.3.tgz}
+    resolution: {integrity: sha512-K7x2rjx8WaTMLPrlkdQjtTgnqYUqVaM8p82gJE2h3audYH/GwOng0zldiXr1U7CzwbLUEIocSzbZHyYIUgVf/g==}
     peerDependencies:
       react: ^16.9.0 || ^17.0.0 || ^18.0.0 || ^19.0.0 || ^19.0.0-rc
       rxjs: '>=7.0.0'
 
   '@univerjs/sheets-numfmt@1.6.3':
-    resolution: {integrity: sha512-Onyx2Z+6DU1PByH6MlHCKrqXJ+iMyZjkMdhStlPmHIh7VDJBIskb5mNVKUDJUyK0ABsns6oBLH/obUPtFsBn/A==, tarball: https://registry.npmjs.org/@univerjs/sheets-numfmt/-/sheets-numfmt-1.6.3.tgz}
+    resolution: {integrity: sha512-Onyx2Z+6DU1PByH6MlHCKrqXJ+iMyZjkMdhStlPmHIh7VDJBIskb5mNVKUDJUyK0ABsns6oBLH/obUPtFsBn/A==}
     peerDependencies:
       rxjs: '>=7.0.0'
 
   '@univerjs/sheets-sort-ui@1.6.3':
-    resolution: {integrity: sha512-Wj4Fr8DxRDkUk+FvaLlDXJta5lIYX4U1kT6zJzmw/+DM+LcpVPzx/dlEnVeITJ2+9T8qZoYMrSmEq2He3VxWCg==, tarball: https://registry.npmjs.org/@univerjs/sheets-sort-ui/-/sheets-sort-ui-1.6.3.tgz}
+    resolution: {integrity: sha512-Wj4Fr8DxRDkUk+FvaLlDXJta5lIYX4U1kT6zJzmw/+DM+LcpVPzx/dlEnVeITJ2+9T8qZoYMrSmEq2He3VxWCg==}
     peerDependencies:
       react: ^16.9.0 || ^17.0.0 || ^18.0.0 || ^19.0.0 || ^19.0.0-rc
       rxjs: '>=7.0.0'
 
   '@univerjs/sheets-sort@1.6.3':
-    resolution: {integrity: sha512-FQClmb2bNQji80NnZvwAs9fXwpZUlcVWCfJ/He+ipEh1BYfaDC2lk5U9uBre/fpMmSuKJvgbrO3CZLtrVecXgw==, tarball: https://registry.npmjs.org/@univerjs/sheets-sort/-/sheets-sort-1.6.3.tgz}
+    resolution: {integrity: sha512-FQClmb2bNQji80NnZvwAs9fXwpZUlcVWCfJ/He+ipEh1BYfaDC2lk5U9uBre/fpMmSuKJvgbrO3CZLtrVecXgw==}
 
   '@univerjs/sheets-table-ui@1.6.3':
-    resolution: {integrity: sha512-rz+K1L3aCXrVIofpPMk3s1/XDrqRQV924VMzl5ufjPBjxjPQVK6TX5AcCSKrRhicKuao4v2oQmAtVjrFsAu2jQ==, tarball: https://registry.npmjs.org/@univerjs/sheets-table-ui/-/sheets-table-ui-1.6.3.tgz}
+    resolution: {integrity: sha512-rz+K1L3aCXrVIofpPMk3s1/XDrqRQV924VMzl5ufjPBjxjPQVK6TX5AcCSKrRhicKuao4v2oQmAtVjrFsAu2jQ==}
     peerDependencies:
       react: ^16.9.0 || ^17.0.0 || ^18.0.0 || ^19.0.0 || ^19.0.0-rc
       react-dom: ^16.9.0 || ^17.0.0 || ^18.0.0 || ^19.0.0 || ^19.0.0-rc
       rxjs: '>=7.0.0'
 
   '@univerjs/sheets-table@1.6.3':
-    resolution: {integrity: sha512-uoofSdbgWOFwoXyzB9P4PiquE3vcKdfnaA9Rlz1nhnwmxcUckxi9BPBOvj32nfyXj6ajaSBKbUCyY2kZgVhKxw==, tarball: https://registry.npmjs.org/@univerjs/sheets-table/-/sheets-table-1.6.3.tgz}
+    resolution: {integrity: sha512-uoofSdbgWOFwoXyzB9P4PiquE3vcKdfnaA9Rlz1nhnwmxcUckxi9BPBOvj32nfyXj6ajaSBKbUCyY2kZgVhKxw==}
     peerDependencies:
       rxjs: '>=7.0.0'
 
   '@univerjs/sheets-thread-comment-ui@1.6.3':
-    resolution: {integrity: sha512-AsX0BSjA+krqC+76eElsLXr6YFwGjqwfO1TzQKA+tX7Xnt/bz89FBYzJC1SaOO3kGPvdCPz19BU/uOq5MIbVoA==, tarball: https://registry.npmjs.org/@univerjs/sheets-thread-comment-ui/-/sheets-thread-comment-ui-1.6.3.tgz}
+    resolution: {integrity: sha512-AsX0BSjA+krqC+76eElsLXr6YFwGjqwfO1TzQKA+tX7Xnt/bz89FBYzJC1SaOO3kGPvdCPz19BU/uOq5MIbVoA==}
     peerDependencies:
       react: ^16.9.0 || ^17.0.0 || ^18.0.0 || ^19.0.0 || ^19.0.0-rc
       rxjs: '>=7.0.0'
 
   '@univerjs/sheets-thread-comment@1.6.3':
-    resolution: {integrity: sha512-idPgGMpu8kVajaZRVBSqMlpwAI3+Z8PcqlZ4d5rFSk0ONsnlS4DgXePt5ThA3pK9yiwEyoP19cGQ4vtVJ6yXvQ==, tarball: https://registry.npmjs.org/@univerjs/sheets-thread-comment/-/sheets-thread-comment-1.6.3.tgz}
+    resolution: {integrity: sha512-idPgGMpu8kVajaZRVBSqMlpwAI3+Z8PcqlZ4d5rFSk0ONsnlS4DgXePt5ThA3pK9yiwEyoP19cGQ4vtVJ6yXvQ==}
     peerDependencies:
       rxjs: '>=7.0.0'
 
   '@univerjs/sheets-ui@1.6.3':
-    resolution: {integrity: sha512-KaZQ4e69I9ULQcajBppH1pASSDnvuGFkLxFQez1f9sDALYKtigaVCxUdK3vQ5MIZQ9b6tMiBU+bXFVXreKbezw==, tarball: https://registry.npmjs.org/@univerjs/sheets-ui/-/sheets-ui-1.6.3.tgz}
+    resolution: {integrity: sha512-KaZQ4e69I9ULQcajBppH1pASSDnvuGFkLxFQez1f9sDALYKtigaVCxUdK3vQ5MIZQ9b6tMiBU+bXFVXreKbezw==}
     peerDependencies:
       react: ^16.9.0 || ^17.0.0 || ^18.0.0 || ^19.0.0 || ^19.0.0-rc
       rxjs: '>=7.0.0'
 
   '@univerjs/sheets@1.6.3':
-    resolution: {integrity: sha512-HzmjXaU5sS3QpxClL4ioxhCNr3BJapgFJ9Zx4thEnK+DxiZNoNSVF90aC35gEN85mSAaZ9X1hTCmNBI07jVg8w==, tarball: https://registry.npmjs.org/@univerjs/sheets/-/sheets-1.6.3.tgz}
+    resolution: {integrity: sha512-HzmjXaU5sS3QpxClL4ioxhCNr3BJapgFJ9Zx4thEnK+DxiZNoNSVF90aC35gEN85mSAaZ9X1hTCmNBI07jVg8w==}
     peerDependencies:
       rxjs: '>=7.0.0'
 
   '@univerjs/telemetry@1.6.3':
-    resolution: {integrity: sha512-8GH7ychyX8VQUDwdA3ODbaotNAC07fVxblI5SFGpccqXgFtFnsum+irhEXtDmq/stEPpf12iOzM+DXNryj/UmA==, tarball: https://registry.npmjs.org/@univerjs/telemetry/-/telemetry-1.6.3.tgz}
+    resolution: {integrity: sha512-8GH7ychyX8VQUDwdA3ODbaotNAC07fVxblI5SFGpccqXgFtFnsum+irhEXtDmq/stEPpf12iOzM+DXNryj/UmA==}
 
   '@univerjs/themes@1.6.3':
-    resolution: {integrity: sha512-SnULyubdQoZlXqwT8cJv58FJSlkXYoya2FZxiQT+BckM2Lv3xT25R00NF0iTkdXjwqx1ijZEhUimfDmtkAcTzw==, tarball: https://registry.npmjs.org/@univerjs/themes/-/themes-1.6.3.tgz}
+    resolution: {integrity: sha512-SnULyubdQoZlXqwT8cJv58FJSlkXYoya2FZxiQT+BckM2Lv3xT25R00NF0iTkdXjwqx1ijZEhUimfDmtkAcTzw==}
 
   '@univerjs/thread-comment-ui@1.6.3':
-    resolution: {integrity: sha512-nvSeWXea4PnnLXFO+dCKooKcXnLWgojV0TXg6kBcmSWe3+Y6LOJpDUrv+mwzAmQq9Ss2WL3ThnxtHXJbqjIPvg==, tarball: https://registry.npmjs.org/@univerjs/thread-comment-ui/-/thread-comment-ui-1.6.3.tgz}
+    resolution: {integrity: sha512-nvSeWXea4PnnLXFO+dCKooKcXnLWgojV0TXg6kBcmSWe3+Y6LOJpDUrv+mwzAmQq9Ss2WL3ThnxtHXJbqjIPvg==}
     peerDependencies:
       react: ^16.9.0 || ^17.0.0 || ^18.0.0 || ^19.0.0 || ^19.0.0-rc
       rxjs: '>=7.0.0'
 
   '@univerjs/thread-comment@1.6.3':
-    resolution: {integrity: sha512-NAH/yIhvTkEkEUIkOuixBDTXTSMc5dIJ1c8v8MFvDM6p1lFMrTe7ksi5fD7ZqNUp5bb0bKR3RaDmj89defx7Ag==, tarball: https://registry.npmjs.org/@univerjs/thread-comment/-/thread-comment-1.6.3.tgz}
+    resolution: {integrity: sha512-NAH/yIhvTkEkEUIkOuixBDTXTSMc5dIJ1c8v8MFvDM6p1lFMrTe7ksi5fD7ZqNUp5bb0bKR3RaDmj89defx7Ag==}
     peerDependencies:
       rxjs: '>=7.0.0'
 
   '@univerjs/ui@1.6.3':
-    resolution: {integrity: sha512-BIwiXT566LnprgcnfN0kHIGbOCfh+aQnvjAneCmlgp14ORcwr5KpL1Zc0X00iQBrOw7QpmWKsZ1kD6+ChIuQCQ==, tarball: https://registry.npmjs.org/@univerjs/ui/-/ui-1.6.3.tgz}
+    resolution: {integrity: sha512-BIwiXT566LnprgcnfN0kHIGbOCfh+aQnvjAneCmlgp14ORcwr5KpL1Zc0X00iQBrOw7QpmWKsZ1kD6+ChIuQCQ==}
     peerDependencies:
       react: ^16.9.0 || ^17.0.0 || ^18.0.0 || ^19.0.0 || ^19.0.0-rc
       react-dom: ^16.9.0 || ^17.0.0 || ^18.0.0 || ^19.0.0 || ^19.0.0-rc
@@ -2705,6 +2732,10 @@ packages:
   once@1.4.0:
     resolution: {integrity: sha512-lNaJgI+2Q5URQBkccEKHTQOPaXdUxnZZElQTZY0MFUAuaEqe1E+Nyvgdz/aIyNi6Z9MzO5dv1H8n58/GELp3+w==}
 
+  ooxml-inspector@0.3.0:
+    resolution: {integrity: sha512-NAadIB6qhyv7Ha8k1lHkyMN9o7bpHh1mqPla/A9OyjfRx54FitX2VFP99gsaS4d7WNMbLf8Ebz6/rD7D4oPVcw==}
+    engines: {node: '>=20'}
+
   open@10.2.0:
     resolution: {integrity: sha512-YgBpdJHPyQ2UE5x+hlSXcnejzAvD0b22U2OuAP+8OnlJT+PjWPxtgmGqKKc+RgTM63U9gN0YzrYc71R2WT/hTA==}
     engines: {node: '>=18'}
@@ -2855,6 +2886,10 @@ packages:
 
   safer-buffer@2.1.2:
     resolution: {integrity: sha512-YZo3K82SD7Riyi0E1EQPojLz7kpepnSQI9IyPbHHg1XXXevb5dJI7tpyN2ADxGcQbHG7vcyRHk0cbwqcQriUtg==}
+
+  saxes@6.0.0:
+    resolution: {integrity: sha512-xAg7SOnEhrm5zI3puOOKyy1OMcMlIJZYNJY7xLBwSze0UjhPLnWfj2GF2EpT0jmzaJKIWKHLsaSSajf35bcYnA==}
+    engines: {node: '>=v12.22.7'}
 
   scheduler@0.28.0:
     resolution: {integrity: sha512-juorfCmIkIw8tT+p5BXSm6PJjQF/ycEYmKyzURCIt/RaZIhL+PulbQ9Yu2z1HdOJDdqDTlxA1+xKBmHXJsczAw==}
@@ -3131,6 +3166,9 @@ packages:
     resolution: {integrity: sha512-h3Fbisa2nKGPxCpm89Hk33lBLsnaGBvctQopaBSOW/uIs6FTe1ATyAnKFJrzVs9vpGdsTe73WF3V4lIsk4Gacw==}
     engines: {node: '>=18'}
 
+  xmlchars@2.2.0:
+    resolution: {integrity: sha512-JZnDKK8B0RCDw84FNdDAIpZK+JuJw+s7Lz8nksI7SIuU3UXJJslUthsi+uWBUYOwPFwW7W7PRLRfUKpxjtjFCw==}
+
   y18n@5.0.8:
     resolution: {integrity: sha512-0pfFzegeDWJHJIAmTLRP2DwHjdF5s7jo9tuztdQxAhINCdvS+3nGINqPd00AphqJR/0LhANUS6/+7SCb98YOfA==}
     engines: {node: '>=10'}
@@ -3229,6 +3267,35 @@ snapshots:
   '@noble/hashes@1.8.0': {}
 
   '@noble/hashes@2.2.0': {}
+
+  '@ooxml-inspector/drawingml@0.3.0':
+    dependencies:
+      '@ooxml-inspector/opc': 0.3.0
+      '@ooxml-inspector/xml': 0.3.0
+
+  '@ooxml-inspector/formula@0.3.0': {}
+
+  '@ooxml-inspector/opc@0.3.0':
+    dependencies:
+      '@ooxml-inspector/xml': 0.3.0
+      fflate: 0.8.3
+
+  '@ooxml-inspector/pptx@0.3.0':
+    dependencies:
+      '@ooxml-inspector/drawingml': 0.3.0
+      '@ooxml-inspector/opc': 0.3.0
+      '@ooxml-inspector/xml': 0.3.0
+
+  '@ooxml-inspector/xlsx@0.3.0':
+    dependencies:
+      '@ooxml-inspector/drawingml': 0.3.0
+      '@ooxml-inspector/formula': 0.3.0
+      '@ooxml-inspector/opc': 0.3.0
+      '@ooxml-inspector/xml': 0.3.0
+
+  '@ooxml-inspector/xml@0.3.0':
+    dependencies:
+      saxes: 6.0.0
 
   '@oxc-project/runtime@0.139.0': {}
 
@@ -6768,6 +6835,11 @@ snapshots:
     dependencies:
       wrappy: 1.0.2
 
+  ooxml-inspector@0.3.0:
+    dependencies:
+      '@ooxml-inspector/pptx': 0.3.0
+      '@ooxml-inspector/xlsx': 0.3.0
+
   open@10.2.0:
     dependencies:
       default-browser: 5.5.1
@@ -6964,6 +7036,10 @@ snapshots:
       tslib: 2.8.1
 
   safer-buffer@2.1.2: {}
+
+  saxes@6.0.0:
+    dependencies:
+      xmlchars: 2.2.0
 
   scheduler@0.28.0: {}
 
@@ -7200,6 +7276,8 @@ snapshots:
   wsl-utils@0.1.0:
     dependencies:
       is-wsl: 3.1.1
+
+  xmlchars@2.2.0: {}
 
   y18n@5.0.8: {}
 

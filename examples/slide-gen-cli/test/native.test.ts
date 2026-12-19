@@ -7,7 +7,8 @@ import { beforeEach, expect, it } from "vitest";
 import { startTestServer } from "./start-test-server.js";
 import { createUniverRenderRuntime } from "@univer-cli/univer-render-runtime";
 import type { ISlideData } from "@univerjs-pro/slides";
-import { strFromU8, strToU8, unzipSync, zipSync } from "fflate";
+import { strToU8, zipSync } from "fflate";
+import { openPresentation, openWorkbook } from "ooxml-inspector";
 import { loadRuntime } from "../src/cli/features/unit-content.js";
 
 const execFileAsync = promisify(execFile);
@@ -127,29 +128,76 @@ it("replays native chart and table after full-page replacement", async () => {
   expect(() =>
     validateNativeExport(enhancementSource.replace(".setCategoryField(0)", ""), pptxBytes),
   ).toThrow(/category and value mapping/);
-  expect(() =>
-    validateNativeExport(
-      enhancementSource,
-      zipSync({ "ppt/slides/slide1.xml": strToU8("<p:sld/>") }),
-    ),
-  ).toThrow(/chart XML/);
+  expect(() => validateNativeExport(enhancementSource, emptyPptx())).toThrow(/chart XML/);
 }, 180_000);
 
 function validateNativeExport(source: string, bytes: Uint8Array): void {
   if (!/setCategoryField\(0\)[\s\S]*setValueFields\(\[1\]\)/.test(source)) {
     throw new Error("Native chart requires category and value mapping");
   }
-  const entries = unzipSync(bytes);
-  if (!Object.keys(entries).some((name) => /^ppt\/charts\/chart\d+\.xml$/.test(name))) {
+  const presentation = openPresentation(bytes);
+  const slide = presentation.slideAt(0);
+  if (slide === undefined) {
+    throw new Error("PPTX is missing slide 1");
+  }
+  const charts = slide.parts.charts();
+  if (charts.length === 0) {
     throw new Error("PPTX is missing chart XML");
   }
-  if (!Object.keys(entries).some((name) => /^ppt\/embeddings\/.*\.xlsx$/.test(name))) {
+  const embeddedWorkbookPart = charts
+    .map((chart) => {
+      const rId = chart.externalData?.rId;
+      return rId === undefined ? undefined : chart.rawPart.resolveRel(rId);
+    })
+    .find((part) => part !== undefined && part.path.endsWith(".xlsx"));
+  if (embeddedWorkbookPart === undefined) {
     throw new Error("PPTX is missing embedded workbook");
   }
-  const slideXml = entries["ppt/slides/slide1.xml"];
-  if (slideXml === undefined || !strFromU8(slideXml).includes("<a:tbl>")) {
+  if (openWorkbook(embeddedWorkbookPart.bytes()).worksheets().length === 0) {
+    throw new Error("PPTX embedded workbook is missing worksheets");
+  }
+  if (slide.xmlDocument().descendants("tbl").length === 0) {
     throw new Error("PPTX slide XML is missing native table");
   }
+}
+
+function emptyPptx(): Uint8Array {
+  return zipSync({
+    "[Content_Types].xml": strToU8(
+      `<?xml version="1.0" encoding="UTF-8" standalone="yes"?>` +
+        `<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types">` +
+        `<Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/>` +
+        `<Default Extension="xml" ContentType="application/xml"/>` +
+        `<Override PartName="/ppt/presentation.xml" ContentType="application/vnd.openxmlformats-officedocument.presentationml.presentation.main+xml"/>` +
+        `<Override PartName="/ppt/slides/slide1.xml" ContentType="application/vnd.openxmlformats-officedocument.presentationml.slide+xml"/>` +
+        `</Types>`,
+    ),
+    "_rels/.rels": strToU8(
+      `<?xml version="1.0" encoding="UTF-8" standalone="yes"?>` +
+        `<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">` +
+        `<Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="ppt/presentation.xml"/>` +
+        `</Relationships>`,
+    ),
+    "ppt/presentation.xml": strToU8(
+      `<?xml version="1.0" encoding="UTF-8" standalone="yes"?>` +
+        `<p:presentation xmlns:p="http://schemas.openxmlformats.org/presentationml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships">` +
+        `<p:sldIdLst><p:sldId id="256" r:id="rId1"/></p:sldIdLst>` +
+        `<p:notesSz cx="6858000" cy="9144000"/>` +
+        `</p:presentation>`,
+    ),
+    "ppt/_rels/presentation.xml.rels": strToU8(
+      `<?xml version="1.0" encoding="UTF-8" standalone="yes"?>` +
+        `<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">` +
+        `<Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/slide" Target="slides/slide1.xml"/>` +
+        `</Relationships>`,
+    ),
+    "ppt/slides/slide1.xml": strToU8(
+      `<?xml version="1.0" encoding="UTF-8" standalone="yes"?>` +
+        `<p:sld xmlns:p="http://schemas.openxmlformats.org/presentationml/2006/main">` +
+        `<p:cSld><p:spTree><p:nvGrpSpPr><p:cNvPr id="1" name=""/><p:cNvGrpSpPr/><p:nvPr/></p:nvGrpSpPr><p:grpSpPr/></p:spTree></p:cSld>` +
+        `</p:sld>`,
+    ),
+  });
 }
 
 async function nativeCounts(unitId: string, worktreeId: string) {
