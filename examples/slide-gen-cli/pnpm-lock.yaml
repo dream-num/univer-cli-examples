@@ -339,7 +339,7 @@ importers:
         specifier: ^24.10.0
         version: 24.13.3
       ooxml-inspector:
-        specifier: ^0.3.0
+        specifier: 0.3.0
         version: 0.3.0
       oxfmt:
         specifier: 0.64.0
