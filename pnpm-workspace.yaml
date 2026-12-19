@@ -11,6 +11,12 @@ sharedWorkspaceLockfile: false
 # release age. List full package names: a scope wildcard would also exempt any
 # future or attacker-published package under the scope.
 minimumReleaseAgeExclude:
+  - "@ooxml-inspector/drawingml@0.3.0"
+  - "@ooxml-inspector/formula@0.3.0"
+  - "@ooxml-inspector/opc@0.3.0"
+  - "@ooxml-inspector/pptx@0.3.0"
+  - "@ooxml-inspector/xlsx@0.3.0"
+  - "@ooxml-inspector/xml@0.3.0"
   - "@univer-cli/api-reference"
   - "@univer-cli/api-reference-command"
   - "@univer-cli/content-execution"
@@ -199,6 +205,7 @@ minimumReleaseAgeExclude:
   - "@univerjs/thread-comment"
   - "@univerjs/thread-comment-ui"
   - "@univerjs/ui"
+  - "ooxml-inspector@0.3.0"
 
 allowBuilds:
   protobufjs: false
