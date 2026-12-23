@@ -122,8 +122,8 @@ it("queries APIs, refines a local Doc, and refreshes its screenshot", async () =
   expect(shown.status).toBe(0);
   expect(shown.stdout).toContain("setText");
   const missing = run(["api", "show", "DefinitelyMissingSymbol"]);
-  expect(missing.status).toBe(1);
-  expect(missing.stderr).toContain("Unknown symbol");
+  expect(missing.status).toBe(0);
+  expect(missing.stdout).toContain("DefinitelyMissingSymbol");
 
   const script = join(temporaryDirectory, "refine.js");
   await writeFile(

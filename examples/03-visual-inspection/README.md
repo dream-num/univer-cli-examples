@@ -34,7 +34,7 @@ univer-example-cli inspect range A1:B2 --worksheet index:1 --unit "$SHEET_ID" --
 univer-example-cli screenshot --unit "$SHEET_ID" --sheet Data --range A1:B2 --out output/sheet
 ```
 
-The second row of `displayValues` should be `["January", "120"]`. Open the PNG at the path printed by `screenshot` and check that both rows are visible and the text fits. To make adjustments in the web editor, run `univer-example-cli open --unit "$SHEET_ID"`.
+In the inspection output, `cells` should contain `"A2": "January"` and `"B2": 120`. Open the PNG at the path printed by `screenshot` and check that both rows are visible and the text fits. To make adjustments in the web editor, run `univer-example-cli open --unit "$SHEET_ID"`.
 
 ## Review Docs and Slides
 
