@@ -4,7 +4,7 @@ import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { promisify } from "node:util";
 import { WorktreeClient } from "@univerjs-pro/collaboration-worktree-client";
-import { unzipSync } from "fflate";
+import { openPresentation } from "ooxml-inspector";
 import { beforeEach, expect, it } from "vitest";
 import { startTestServer } from "./start-test-server.js";
 import { createFixtureResourceLibrary } from "./resource-fixture.js";
@@ -375,10 +375,8 @@ it("authors the Baseline Deck and collects per-page Review Evidence", async () =
     worktreeId,
   );
   expect(exportResult.stderr).toBe("");
-  const entries = Object.keys(unzipSync(await readFile(exportedPptx)));
-  expect(entries.filter((name) => /^ppt\/slides\/slide\d+\.xml$/.test(name))).toHaveLength(
-    pageFiles.length,
-  );
+  const presentation = openPresentation(await readFile(exportedPptx));
+  expect(presentation.slides()).toHaveLength(pageFiles.length);
   expect(
     JSON.parse(await run("inspect", "presentation", "--unit", unitId, "--trunk", "--json")).slides,
   ).toHaveLength(1);

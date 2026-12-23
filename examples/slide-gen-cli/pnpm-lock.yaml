@@ -180,9 +180,9 @@ importers:
       '@types/node':
         specifier: ^24.10.0
         version: 24.19.4
-      fflate:
-        specifier: 0.8.3
-        version: 0.8.3
+      ooxml-inspector:
+        specifier: 0.3.0
+        version: 0.3.0
       oxfmt:
         specifier: 0.64.0
         version: 0.64.0
@@ -289,6 +289,30 @@ packages:
   '@noble/ciphers@2.5.0':
     resolution: {integrity: sha512-8GB6VZwFrAex77/Mu3UBHhoTKxod8lc0yXxoGyhhyp9uXDLBVE4LoIQCJyOcQInmU7s7GcT0jqa3Vm7aTu7Xww==}
     engines: {node: '>= 20.19.0'}
+
+  '@ooxml-inspector/drawingml@0.3.0':
+    resolution: {integrity: sha512-C3qQNo/Y6KKgZdKMkitEc9tPLGpdWUxrLdLuav9RSIkMeMpAb0X2CFW8wKFJkMOsMx/0sTB7mcFkAjcM1ftojg==}
+    engines: {node: '>=20'}
+
+  '@ooxml-inspector/formula@0.3.0':
+    resolution: {integrity: sha512-lDt/K3ZjmO+umZ1WK2aWKatC53EWccUK5ECU8tB8M6xT22KzZqSe7MGFLB2uf8CJr2xA6eDI8Z5qcKxS9j0HeQ==}
+    engines: {node: '>=20'}
+
+  '@ooxml-inspector/opc@0.3.0':
+    resolution: {integrity: sha512-IZCcal4wCQhDGKCqX8f+9/lXNL+yR2FJQgkNtoiK9LkaQvJ3PuXAH1MeIEkK2PlBthUCmj+OVVzp4yA0nLpkcQ==}
+    engines: {node: '>=20'}
+
+  '@ooxml-inspector/pptx@0.3.0':
+    resolution: {integrity: sha512-iBMpc4sGCucFKWqri91Byx7g3H/MqnLItzSK19o+GNe6ACHdvMw7+5Jb4WebV+9sbUmdopUkNFYS4quaRM0NxQ==}
+    engines: {node: '>=20'}
+
+  '@ooxml-inspector/xlsx@0.3.0':
+    resolution: {integrity: sha512-999JuV54fQ3x7GcJ0xLkHk+Zwo8pyl1Cw9EiDkeAyiR0sX+3/T381hUzK5a3KSVtpwQlbwPUPgUJeywldOyqvw==}
+    engines: {node: '>=20'}
+
+  '@ooxml-inspector/xml@0.3.0':
+    resolution: {integrity: sha512-7zLWx71pTnFelP8k6KiZS6oW7aL+1iKbnja0Ifez0RDJMwn5konWO4wwbqMvjeKmUbMnxbxjfU8AIHZTFSpe0g==}
+    engines: {node: '>=20'}
 
   '@oxc-project/runtime@0.139.0':
     resolution: {integrity: sha512-WnuGdceWtRdqD7f3alOIDXN6bnGuGtFjtQf/dHjzgn2im7eKaYRJTEl2T1kFEWPhBWCDk+UDYgsTLUE5L6jc0w==}
@@ -2596,6 +2620,10 @@ packages:
   once@1.4.0:
     resolution: {integrity: sha512-lNaJgI+2Q5URQBkccEKHTQOPaXdUxnZZElQTZY0MFUAuaEqe1E+Nyvgdz/aIyNi6Z9MzO5dv1H8n58/GELp3+w==}
 
+  ooxml-inspector@0.3.0:
+    resolution: {integrity: sha512-NAadIB6qhyv7Ha8k1lHkyMN9o7bpHh1mqPla/A9OyjfRx54FitX2VFP99gsaS4d7WNMbLf8Ebz6/rD7D4oPVcw==}
+    engines: {node: '>=20'}
+
   open@10.2.0:
     resolution: {integrity: sha512-YgBpdJHPyQ2UE5x+hlSXcnejzAvD0b22U2OuAP+8OnlJT+PjWPxtgmGqKKc+RgTM63U9gN0YzrYc71R2WT/hTA==}
     engines: {node: '>=18'}
@@ -2746,6 +2774,10 @@ packages:
 
   safer-buffer@2.1.2:
     resolution: {integrity: sha512-YZo3K82SD7Riyi0E1EQPojLz7kpepnSQI9IyPbHHg1XXXevb5dJI7tpyN2ADxGcQbHG7vcyRHk0cbwqcQriUtg==}
+
+  saxes@6.0.0:
+    resolution: {integrity: sha512-xAg7SOnEhrm5zI3puOOKyy1OMcMlIJZYNJY7xLBwSze0UjhPLnWfj2GF2EpT0jmzaJKIWKHLsaSSajf35bcYnA==}
+    engines: {node: '>=v12.22.7'}
 
   scheduler@0.28.0:
     resolution: {integrity: sha512-juorfCmIkIw8tT+p5BXSm6PJjQF/ycEYmKyzURCIt/RaZIhL+PulbQ9Yu2z1HdOJDdqDTlxA1+xKBmHXJsczAw==}
@@ -3012,6 +3044,9 @@ packages:
     resolution: {integrity: sha512-h3Fbisa2nKGPxCpm89Hk33lBLsnaGBvctQopaBSOW/uIs6FTe1ATyAnKFJrzVs9vpGdsTe73WF3V4lIsk4Gacw==}
     engines: {node: '>=18'}
 
+  xmlchars@2.2.0:
+    resolution: {integrity: sha512-JZnDKK8B0RCDw84FNdDAIpZK+JuJw+s7Lz8nksI7SIuU3UXJJslUthsi+uWBUYOwPFwW7W7PRLRfUKpxjtjFCw==}
+
   y18n@5.0.8:
     resolution: {integrity: sha512-0pfFzegeDWJHJIAmTLRP2DwHjdF5s7jo9tuztdQxAhINCdvS+3nGINqPd00AphqJR/0LhANUS6/+7SCb98YOfA==}
     engines: {node: '>=10'}
@@ -3102,6 +3137,35 @@ snapshots:
   '@neon-rs/load@0.0.4': {}
 
   '@noble/ciphers@2.5.0': {}
+
+  '@ooxml-inspector/drawingml@0.3.0':
+    dependencies:
+      '@ooxml-inspector/opc': 0.3.0
+      '@ooxml-inspector/xml': 0.3.0
+
+  '@ooxml-inspector/formula@0.3.0': {}
+
+  '@ooxml-inspector/opc@0.3.0':
+    dependencies:
+      '@ooxml-inspector/xml': 0.3.0
+      fflate: 0.8.3
+
+  '@ooxml-inspector/pptx@0.3.0':
+    dependencies:
+      '@ooxml-inspector/drawingml': 0.3.0
+      '@ooxml-inspector/opc': 0.3.0
+      '@ooxml-inspector/xml': 0.3.0
+
+  '@ooxml-inspector/xlsx@0.3.0':
+    dependencies:
+      '@ooxml-inspector/drawingml': 0.3.0
+      '@ooxml-inspector/formula': 0.3.0
+      '@ooxml-inspector/opc': 0.3.0
+      '@ooxml-inspector/xml': 0.3.0
+
+  '@ooxml-inspector/xml@0.3.0':
+    dependencies:
+      saxes: 6.0.0
 
   '@oxc-project/runtime@0.139.0': {}
 
@@ -6710,6 +6774,11 @@ snapshots:
     dependencies:
       wrappy: 1.0.2
 
+  ooxml-inspector@0.3.0:
+    dependencies:
+      '@ooxml-inspector/pptx': 0.3.0
+      '@ooxml-inspector/xlsx': 0.3.0
+
   open@10.2.0:
     dependencies:
       default-browser: 5.5.1
@@ -6907,6 +6976,10 @@ snapshots:
       tslib: 2.9.1
 
   safer-buffer@2.1.2: {}
+
+  saxes@6.0.0:
+    dependencies:
+      xmlchars: 2.2.0
 
   scheduler@0.28.0: {}
 
@@ -7139,6 +7212,8 @@ snapshots:
   wsl-utils@0.1.0:
     dependencies:
       is-wsl: 3.1.1
+
+  xmlchars@2.2.0: {}
 
   y18n@5.0.8: {}
 

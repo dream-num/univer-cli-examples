@@ -7,7 +7,7 @@ import { beforeEach, expect, it } from "vitest";
 import { startTestServer } from "./start-test-server.js";
 import { createUniverRenderRuntime } from "@univer-cli/univer-render-runtime";
 import type { ISlideData } from "@univerjs-pro/slides";
-import { strFromU8, strToU8, unzipSync, zipSync } from "fflate";
+import { openPresentation, openWorkbook } from "ooxml-inspector";
 import { loadRuntime } from "../src/cli/features/unit-content.js";
 
 const execFileAsync = promisify(execFile);
@@ -122,35 +122,19 @@ it("replays native chart and table after full-page replacement", async () => {
     worktreeId,
   );
   expect(exporterDiagnostics.stderr).not.toMatch(/error|invalid|drop/i);
-  const pptxBytes = await readFile(pptx);
-  validateNativeExport(enhancementSource, pptxBytes);
-  expect(() =>
-    validateNativeExport(enhancementSource.replace(".setCategoryField(0)", ""), pptxBytes),
-  ).toThrow(/category and value mapping/);
-  expect(() =>
-    validateNativeExport(
-      enhancementSource,
-      zipSync({ "ppt/slides/slide1.xml": strToU8("<p:sld/>") }),
-    ),
-  ).toThrow(/chart XML/);
-}, 180_000);
+  const presentation = openPresentation(await readFile(pptx));
+  const slide = presentation.slideAt(0);
+  expect(slide).toBeDefined();
 
-function validateNativeExport(source: string, bytes: Uint8Array): void {
-  if (!/setCategoryField\(0\)[\s\S]*setValueFields\(\[1\]\)/.test(source)) {
-    throw new Error("Native chart requires category and value mapping");
-  }
-  const entries = unzipSync(bytes);
-  if (!Object.keys(entries).some((name) => /^ppt\/charts\/chart\d+\.xml$/.test(name))) {
-    throw new Error("PPTX is missing chart XML");
-  }
-  if (!Object.keys(entries).some((name) => /^ppt\/embeddings\/.*\.xlsx$/.test(name))) {
-    throw new Error("PPTX is missing embedded workbook");
-  }
-  const slideXml = entries["ppt/slides/slide1.xml"];
-  if (slideXml === undefined || !strFromU8(slideXml).includes("<a:tbl>")) {
-    throw new Error("PPTX slide XML is missing native table");
-  }
-}
+  const charts = slide!.parts.charts();
+  expect(charts).toHaveLength(1);
+  const embeddedWorkbookPart = charts[0]?.externalData?.rId
+    ? charts[0].rawPart.resolveRel(charts[0].externalData.rId)
+    : undefined;
+  expect(embeddedWorkbookPart?.path).toMatch(/\.xlsx$/);
+  expect(openWorkbook(embeddedWorkbookPart!.bytes()).worksheets().length).toBeGreaterThan(0);
+  expect(slide!.xmlDocument().descendants("tbl")).toHaveLength(1);
+}, 180_000);
 
 async function nativeCounts(unitId: string, worktreeId: string) {
   return JSON.parse(
