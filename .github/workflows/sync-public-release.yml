@@ -1,9 +1,7 @@
 name: Sync Public SDK Release
-run-name: Sync Public SDK ${{ github.event.client_payload.version || inputs.version || github.event.pull_request.head.ref }}
+run-name: Sync Public SDK ${{ inputs.version || github.event.pull_request.head.ref }}
 
 on:
-  repository_dispatch:
-    types: [sdk-candidate-ready]
   workflow_dispatch:
     inputs:
       version:
@@ -33,7 +31,7 @@ jobs:
   sync:
     if: github.event_name != 'pull_request'
     concurrency:
-      group: sync-public-release-${{ github.event.action == 'sdk-candidate-ready' && 'insider' || inputs.registry_mode || 'public' }}-${{ github.event.client_payload.version || inputs.version }}
+      group: sync-public-release-${{ inputs.registry_mode || 'public' }}-${{ inputs.version }}
       cancel-in-progress: false
     runs-on: ubuntu-latest
     timeout-minutes: 15
@@ -63,14 +61,14 @@ jobs:
       - id: sync
         uses: dream-num/release-actions/sync-public-sdk@v1
         with:
-          version: ${{ github.event.client_payload.version || inputs.version }}
-          target-branch: ${{ github.event.client_payload.target_branch || inputs.target_branch || '' }}
+          version: ${{ inputs.version }}
+          target-branch: ${{ inputs.target_branch || '' }}
           lockfile-layout: per-subdir
           subdirs-root: examples
           version-manifest: examples/01-content-operations/package.json
           version-package: "@univer-cli/headless-univer"
           bump-univer-deps: "true"
-          registry-mode: ${{ github.event.action == 'sdk-candidate-ready' && 'insider' || inputs.registry_mode || 'public' }}
+          registry-mode: ${{ inputs.registry_mode || 'public' }}
           token: ${{ steps.app-token.outputs.token }}
 
       - name: Notify on sync failure
@@ -80,7 +78,7 @@ jobs:
           event: sdk-sync
           status: failure
           product: univer-cli-examples (auto-sync)
-          version: ${{ github.event.client_payload.version || inputs.version }}
+          version: ${{ inputs.version }}
           summary: "Downstream public npm sync failed; manual check required."
 
   notify-merged:
