@@ -29,7 +29,7 @@ export UNIVER_LICENSE_KEY="$(cat /path/to/licenseKey.txt)"
 ## Repository layout
 
 This repository is a pnpm **workspace**: shared toolchain and supply-chain configuration lives at
-the root (`.npmrc`, `pnpm-workspace.yaml`), while every example keeps its own `package.json` and
+the root (`pnpm-workspace.yaml`), while every example keeps its own `package.json` and
 `pnpm-lock.yaml` (`sharedWorkspaceLockfile: false`).
 
 Two rules keep the examples distributable — do not revert them:
@@ -48,9 +48,11 @@ Two rules keep the examples distributable — do not revert them:
 its pull request against `main`. Public prereleases (`alpha`, `beta`, `rc`) are isolated on an
 ephemeral `next` branch that is created automatically from `main` on the first public prerelease and
 deleted automatically once the corresponding stable release merges into `main`. Pre-promotion
-verification runs against `main` in an unmerged PR without creating `next`. The CI `merge-gate` runs
-on pull requests into `main` and fails while a non-public registry or a pre-release SDK version is
-committed. The upgrade workflow is documented in [`docs/sdk-upgrade-guide.md`](./docs/sdk-upgrade-guide.md).
+verification runs in an unmerged PR without creating `next` (targeting `main` when `next` does not
+exist or for stable candidates, and `next` while an active prerelease cycle is underway). The CI
+`merge-gate` runs on pull requests into `main` and fails while a non-public registry or a
+pre-release SDK version is committed. The upgrade workflow is documented in
+[`docs/sdk-upgrade-guide.md`](./docs/sdk-upgrade-guide.md).
 
 ## 01 Content Operations
 

@@ -20,7 +20,9 @@ Most SDK upgrades are handled automatically by
 `dream-num/release-actions/sync-public-sdk@v1` with `manage-next-branch: "true"`):
 
 - **Pre-promotion verification (`registry_mode: insider`)**: verifies candidate
-  packages against `main` in an unmerged verification PR without creating `next`.
+  packages in an unmerged verification PR without creating `next` (targeting
+  `main` when `next` does not exist or for stable candidates, and `next` while
+  an active prerelease cycle is underway).
 - **Public prerelease (`X.Y.Z-alpha.*` / `beta.*` / `rc.*`, `registry_mode: public`)**:
   - When `next` does not exist yet, creates `next` from `main` after local bump,
     per-example lockfile refresh, and public hygiene checks pass, then opens an
@@ -44,9 +46,11 @@ when updating examples manually against an already-published public SDK version:
    - Active public prerelease (`X.Y.Z-alpha.*` / `beta.*` / `rc.*`): branch from
      `next` (or update the open sync PR branch) and open the PR against `next`.
 2. **Bump the SDK pins**:
-   - Move every `@univer-cli` / `@univerjs` / `@univerjs-pro` dependency in all
-     `examples/*/package.json` to the exact target version, and update any
-     version mentions in example READMEs if needed.
+   - Move `@univer-cli` / `@univerjs` / `@univerjs-pro` dependencies in all
+     `examples/*/package.json` to the exact target version (independently
+     versioned packages such as native bindings and `@univerjs-pro/cli-assets`
+     keep their own versions unless updated upstream), and update any version
+     mentions in example READMEs if needed.
    - Add any new Univer package names to `minimumReleaseAgeExclude` in
      `pnpm-workspace.yaml` (full package names only, no scope wildcards).
 3. **Refresh each lockfile and verify**:

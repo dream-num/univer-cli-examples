@@ -27,9 +27,8 @@ export UNIVER_LICENSE_KEY="$(cat /path/to/licenseKey.txt)"
 
 ## 仓库结构
 
-本仓库是一个 pnpm **workspace**：工具链与供应链配置集中放在根目录（`.npmrc`、
-`pnpm-workspace.yaml`），每个 example 保留自己的 `package.json` 和 `pnpm-lock.yaml`
-（`sharedWorkspaceLockfile: false`）。
+本仓库是一个 pnpm **workspace**：工具链与供应链配置集中放在根目录（`pnpm-workspace.yaml`），
+每个 example 保留自己的 `package.json` 和 `pnpm-lock.yaml`（`sharedWorkspaceLockfile: false`）。
 
 两条保证 example 可分发性的规则——请不要回退：
 
@@ -44,8 +43,9 @@ export UNIVER_LICENSE_KEY="$(cat /path/to/licenseKey.txt)"
 `main` 是唯一长期分支，只依赖公开发布的正式版 SDK（`X.Y.Z`），永不携带 `.npmrc`。基于已发布正式版
 SDK 的改动 PR 统一打到 `main`；公网预发布版（`alpha` / `beta` / `rc`）隔离在按周期存在的临时 `next`
 分支上——首个公网预发版自动从 `main` 创建 `next`，对应正式版合入 `main` 后自动清理删除。发布前验证
-PR 直接基于 `main` 验证且不合入、不创建 `next`。CI 合入门禁在打到 `main` 的 PR 上运行，只要提交了
-非公开 registry 或预发布 SDK 版本即报错。升级流程见 [`docs/sdk-upgrade-guide.md`](./docs/sdk-upgrade-guide.md)。
+PR 不合入也不创建 `next`（无 `next` 或正式版候选打到 `main`，活跃预发周期内的后续预发候选打到 `next`）。
+CI 合入门禁在打到 `main` 的 PR 上运行，只要提交了非公开 registry 或预发布 SDK 版本即报错。升级流程见
+[`docs/sdk-upgrade-guide.md`](./docs/sdk-upgrade-guide.md)。
 
 ## 01 Content Operations
 
