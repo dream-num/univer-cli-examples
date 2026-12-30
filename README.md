@@ -43,19 +43,14 @@ Two rules keep the examples distributable — do not revert them:
 
 ### Branch policy
 
-`main` depends only on publicly released SDK packages and never carries an `.npmrc`. A change
-that works against the published SDK, including an upgrade to an SDK version that is already
-public, opens its pull request against `main`. A change that needs an SDK version that is not on
-the public registry yet opens its pull request against the `<version>-next` branch, named after
-the currently published SDK version (for example `1.3.1-next` while 1.3.1 is published). That
-branch commits a root `.npmrc` pointing the `@univer-cli`, `@univerjs`, and `@univerjs-pro` scopes
-at the insider registry, and is merged into `main` and deleted once the release is public. The CI
-merge gate runs on pull requests into `main` and fails while a private registry or a pre-release
-SDK version is committed: **before merging into main, all npm packages must be promoted to the
-public npm registry and the private registry config must be removed.** Lockfiles record only
-integrity hashes, so they do not need to change when packages are promoted. The step-by-step
-procedure lives in [`docs/sdk-upgrade-guide.md`](./docs/sdk-upgrade-guide.md) (internal workflow
-documentation, not a learning example).
+`main` is the only long-lived branch: it depends only on publicly released stable SDK packages
+(`X.Y.Z`) and never carries an `.npmrc`. A change that works against the published stable SDK opens
+its pull request against `main`. Public prereleases (`alpha`, `beta`, `rc`) are isolated on an
+ephemeral `next` branch that is created automatically from `main` on the first public prerelease and
+deleted automatically once the corresponding stable release merges into `main`. Pre-promotion
+verification runs against `main` in an unmerged PR without creating `next`. The CI `merge-gate` runs
+on pull requests into `main` and fails while a non-public registry or a pre-release SDK version is
+committed. The upgrade workflow is documented in [`docs/sdk-upgrade-guide.md`](./docs/sdk-upgrade-guide.md).
 
 ## 01 Content Operations
 

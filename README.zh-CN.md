@@ -41,14 +41,11 @@ export UNIVER_LICENSE_KEY="$(cat /path/to/licenseKey.txt)"
 
 ### 分支策略
 
-`main` 只依赖公开发布的 SDK 包，永不携带 `.npmrc`。能在已发布 SDK 上工作的改动（包括升级到
-已公开的 SDK 版本）PR 打到 `main`；需要尚未公开的 SDK 版本的改动 PR 打到 `<version>-next`
-分支，它以当前已发布的 SDK 版本命名（例如 1.3.1 已发布时为 `1.3.1-next`）。该分支提交一份把
-`@univer-cli`、`@univerjs`、`@univerjs-pro` 三个 scope 指向 insider registry 的根 `.npmrc`，
-在该版本公开后合入 `main` 并删除。CI 合入门禁在打到 `main` 的 PR 上运行，只要提交了私有
-registry 或预发布的 SDK 版本就报错：**合入主分支之前，必须把所有 NPM 包提升到公开 npm，
-并移除私有 registry 配置。** lockfile 只记录 integrity 哈希，包提升后无需改动。完整操作步骤见
-[`docs/sdk-upgrade-guide.md`](./docs/sdk-upgrade-guide.md)（内部工作流文档，不是教学 example）。
+`main` 是唯一长期分支，只依赖公开发布的正式版 SDK（`X.Y.Z`），永不携带 `.npmrc`。基于已发布正式版
+SDK 的改动 PR 统一打到 `main`；公网预发布版（`alpha` / `beta` / `rc`）隔离在按周期存在的临时 `next`
+分支上——首个公网预发版自动从 `main` 创建 `next`，对应正式版合入 `main` 后自动清理删除。发布前验证
+PR 直接基于 `main` 验证且不合入、不创建 `next`。CI 合入门禁在打到 `main` 的 PR 上运行，只要提交了
+非公开 registry 或预发布 SDK 版本即报错。升级流程见 [`docs/sdk-upgrade-guide.md`](./docs/sdk-upgrade-guide.md)。
 
 ## 01 Content Operations
 
